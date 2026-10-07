@@ -170,6 +170,8 @@
           "background_gradient": ""
         }
       }
-    }
+    },
+    "swatch_enable": true,
+    "swatch_map": "Black: #1d1a1a\nIvory: #efe8dc\nCream: #e7ddcf\nChampagne: #e7d9c9\nCamel: #b28a5a\nRosewood: #8d5b58\nRose: #b97978\nBlush: #e7c9c2\nOlive: #7c8678\nSage: #a5b49e\nNavy: #26324a\nChocolate: #5b4334\nStone: #cfc6ba\nGrey: #9a9590\nGray: #9a9590\nWhite: #ffffff"
   }
 }

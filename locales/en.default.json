@@ -100,7 +100,9 @@
       "material": "Materials",
       "finish": "Finish",
       "dimensions": "Overall"
-    }
+    },
+    "low_stock_note": "Low stock — only {{ count }} left.",
+    "low_stock_variant": "Low stock — only {{ count }} left in {{ variant }}."
   },
   "cart": {
     "apply": "Apply",
@@ -255,7 +257,11 @@
     "care_line_dry": "Line dry",
     "care_dry_flat": "Dry flat",
     "fitcare_hint": "Fit & care: add the product metafields custom.fit, custom.model_info or custom.care_symbols to show it on this product.",
-    "club_email": "Email"
+    "club_email": "Email",
+    "fbt_total": "Total price",
+    "fbt_this_item": "This item",
+    "fbt_count_one": "For 1 item",
+    "fbt_count_other": "For [count] items"
   },
   "newsletter": {
     "email_label": "Your email address",

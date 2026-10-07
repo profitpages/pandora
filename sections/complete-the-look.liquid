@@ -11,6 +11,9 @@
   if items == blank
     assign items = s.products
   endif
+  if items == blank and s.fallback
+    assign items = collections.all.products
+  endif
   assign bundle = s.show_bundle
 -%}
 {%- if items.size > 0 or request.design_mode -%}
@@ -102,6 +105,13 @@
       "label": "Products",
       "limit": 8,
       "info": "Used when the product has no custom.complete_the_look metafield (a list of products)."
+    },
+    {
+      "type": "checkbox",
+      "id": "fallback",
+      "label": "Show store products until products are picked",
+      "default": true,
+      "info": "The custom.complete_the_look metafield or the list above always take priority."
     },
     {
       "type": "range",

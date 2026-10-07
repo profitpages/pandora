@@ -25,24 +25,33 @@
         "price_3": {
           "type": "price",
           "settings": {
-            "show_stock": false
+            "show_stock": false,
+            "show_rating": true
           }
         },
         "description_4": {
           "type": "description",
           "settings": {}
         },
-        "variant_picker_5": {
+        "divider_5": {
+          "type": "divider",
+          "settings": {}
+        },
+        "variant_picker_6": {
           "type": "variant_picker",
           "settings": {
             "label_prefix": "Select",
             "size_guide_option": "Size",
             "size_guide_label": "Size guide",
             "size_guide_title": "Size guide",
-            "size_guide_text": "<p>Take your regular size for a close, fluid fit. Between sizes? Size up for a relaxed drape.</p><ul><li>XS — bust 80 cm · waist 62 cm · hip 88 cm</li><li>S — bust 84 cm · waist 66 cm · hip 92 cm</li><li>M — bust 88 cm · waist 70 cm · hip 96 cm</li><li>L — bust 94 cm · waist 76 cm · hip 102 cm</li><li>XL — bust 100 cm · waist 82 cm · hip 108 cm</li></ul><p>For a full chart, link a size guide page in this block.</p>"
+            "size_guide_text": "<p>Take your regular size for a close, fluid fit. Between sizes? Size up for a relaxed drape.</p><ul><li>XS — bust 80 cm · waist 62 cm · hip 88 cm</li><li>S — bust 84 cm · waist 66 cm · hip 92 cm</li><li>M — bust 88 cm · waist 70 cm · hip 96 cm</li><li>L — bust 94 cm · waist 76 cm · hip 102 cm</li><li>XL — bust 100 cm · waist 82 cm · hip 108 cm</li></ul><p>Use the size finder further down this page to match your measurements.</p>"
           }
         },
-        "buy_buttons_6": {
+        "divider_7": {
+          "type": "divider",
+          "settings": {}
+        },
+        "buy_buttons_8": {
           "type": "buy_buttons",
           "settings": {
             "inline_qty": true,
@@ -50,14 +59,15 @@
             "show_wishlist": true
           }
         },
-        "inventory_7": {
+        "inventory_9": {
           "type": "inventory",
           "settings": {
+            "show_in_stock": false,
             "in_stock_text": "",
             "threshold": 5
           }
         },
-        "collapsible_8": {
+        "collapsible_10": {
           "type": "collapsible",
           "settings": {
             "heading": "Delivery",
@@ -65,7 +75,7 @@
             "content": "<p>Free shipping on orders over $75. Orders are carefully packed and dispatched within 1–2 business days.</p>"
           }
         },
-        "collapsible_9": {
+        "collapsible_11": {
           "type": "collapsible",
           "settings": {
             "heading": "Returns",
@@ -73,7 +83,7 @@
             "content": "<p>Returns are accepted within 30 days of delivery, provided your piece is unworn and returned with original tags.</p>"
           }
         },
-        "collapsible_10": {
+        "collapsible_12": {
           "type": "collapsible",
           "settings": {
             "heading": "Garment care",
@@ -81,7 +91,7 @@
             "content": "<p>Follow the care label inside the garment. Steam gently and store on a padded hanger.</p>"
           }
         },
-        "collapsible_11": {
+        "collapsible_13": {
           "type": "collapsible",
           "settings": {
             "heading": "Product details",
@@ -89,7 +99,7 @@
             "content": ""
           }
         },
-        "collapsible_12": {
+        "collapsible_14": {
           "type": "collapsible",
           "settings": {
             "heading": "Materials",
@@ -97,7 +107,7 @@
             "content": "<p>Fabric composition is listed on the care label.</p>"
           }
         },
-        "collapsible_13": {
+        "collapsible_15": {
           "type": "collapsible",
           "settings": {
             "heading": "Fit & sizing",
@@ -111,20 +121,75 @@
         "title_2",
         "price_3",
         "description_4",
-        "variant_picker_5",
-        "buy_buttons_6",
-        "inventory_7",
-        "collapsible_8",
-        "collapsible_9",
+        "divider_5",
+        "variant_picker_6",
+        "divider_7",
+        "buy_buttons_8",
+        "inventory_9",
         "collapsible_10",
         "collapsible_11",
         "collapsible_12",
-        "collapsible_13"
+        "collapsible_13",
+        "collapsible_14",
+        "collapsible_15"
       ]
     },
     "fit_care": {
       "type": "fit-care",
       "settings": {}
+    },
+    "bought_together": {
+      "type": "frequently-bought",
+      "settings": {}
+    },
+    "trust": {
+      "type": "trust-bar",
+      "settings": {
+        "show_icons": true,
+        "caps": true,
+        "full_width": true,
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free shipping over $75",
+            "text": ""
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "30-day returns",
+            "text": ""
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "icon": "shield-check",
+            "title": "Secure payment",
+            "text": ""
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "icon": "headphones",
+            "title": "Stylist support",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4"
+      ]
     },
     "promo": {
       "type": "image-with-text",
@@ -159,14 +224,165 @@
         "color_scheme": "scheme-1"
       }
     },
+    "lookbook": {
+      "type": "lookbook",
+      "settings": {
+        "kicker": "Styled by us",
+        "heading": "Ways to wear it",
+        "columns": 3,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "look_1": {
+          "type": "look",
+          "settings": {
+            "caption": "Slip dress, tailored blazer, ankle boots."
+          }
+        },
+        "look_2": {
+          "type": "look",
+          "settings": {
+            "caption": "Fine knit, wide-leg trouser, loafers."
+          }
+        },
+        "look_3": {
+          "type": "look",
+          "settings": {
+            "caption": "Longline coat over the bias midi skirt."
+          }
+        },
+        "look_4": {
+          "type": "look",
+          "settings": {
+            "caption": "Cotton shirt, relaxed denim, the shoulder bag."
+          }
+        }
+      },
+      "block_order": [
+        "look_1",
+        "look_2",
+        "look_3",
+        "look_4"
+      ]
+    },
+    "size_finder": {
+      "type": "size-finder",
+      "settings": {
+        "kicker": "Find your fit",
+        "heading": "Which size am I?",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "size_1": {
+          "type": "size",
+          "settings": {
+            "size": "XS",
+            "bust": 80,
+            "waist": 62,
+            "hip": 88
+          }
+        },
+        "size_2": {
+          "type": "size",
+          "settings": {
+            "size": "S",
+            "bust": 84,
+            "waist": 66,
+            "hip": 92
+          }
+        },
+        "size_3": {
+          "type": "size",
+          "settings": {
+            "size": "M",
+            "bust": 88,
+            "waist": 70,
+            "hip": 96
+          }
+        },
+        "size_4": {
+          "type": "size",
+          "settings": {
+            "size": "L",
+            "bust": 94,
+            "waist": 76,
+            "hip": 102
+          }
+        },
+        "size_5": {
+          "type": "size",
+          "settings": {
+            "size": "XL",
+            "bust": 100,
+            "waist": 82,
+            "hip": 108
+          }
+        }
+      },
+      "block_order": [
+        "size_1",
+        "size_2",
+        "size_3",
+        "size_4",
+        "size_5"
+      ]
+    },
     "reviews": {
       "type": "reviews",
       "settings": {
         "kicker": "Worn and loved",
         "heading": "Customer reviews",
         "write_label": "Write a review",
-        "color_scheme": "scheme-3"
+        "color_scheme": "scheme-1"
       }
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "kicker": "Good to know",
+        "heading": "Questions, answered",
+        "text": "",
+        "layout": "side",
+        "style": "plus",
+        "align": "left",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "How does this piece fit?",
+            "answer": "<p>Our pieces are cut for a close, fluid fit. Use the size guide or the size finder on this page — and if you are between sizes, size up for a relaxed drape.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "When will my order arrive?",
+            "answer": "<p>Orders are dispatched within 1–2 business days. Shipping is free on orders over $75.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Can I return or exchange it?",
+            "answer": "<p>Yes. Return unworn pieces with their original tags within 30 days of delivery.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "How should I care for it?",
+            "answer": "<p>Follow the care label inside the garment. Steam rather than iron delicate fabrics, and store on a padded hanger.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4"
+      ]
     },
     "recommendations": {
       "type": "product-recommendations",
@@ -191,15 +407,34 @@
         "link_label": "",
         "color_scheme": "scheme-1"
       }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "layout": "split",
+        "field_style": "line",
+        "kicker": "A note from Pandora Fashi",
+        "heading": "Get 10% off your first order",
+        "text": "",
+        "placeholder": "Your email address",
+        "button_label": "Subscribe",
+        "color_scheme": "scheme-6"
+      }
     }
   },
   "order": [
     "main",
     "fit_care",
+    "bought_together",
+    "trust",
     "promo",
     "complete_look",
+    "lookbook",
+    "size_finder",
     "reviews",
+    "faq",
     "recommendations",
-    "recent"
+    "recent",
+    "newsletter"
   ]
 }

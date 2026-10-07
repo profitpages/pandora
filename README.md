@@ -52,23 +52,41 @@ Built from the Canva site `pandora-fashi-shopify-homepage` (home, product page, 
 - Words We Keep (reviews)
 - Newsletter ("Get 10% off your first order")
 
-**Product:**
+**Product** (info column laid out exactly as the Canva page):
 - Breadcrumb.
 - **Gallery:** a vertical thumbnail column beside a full-size main image, with arrows, zoom, video/3D and a count.
-- Info column:
-  - collection eyebrow, title, price
-  - description
-  - colour swatches and size pills, with the size guide
-  - quantity, Add to bag and wishlist
-  - stock note
-- Accordions: Delivery · Returns · Garment care · Product details · Materials · Fit & sizing.
+- **Info column:**
+  - grey uppercase collection eyebrow, serif title
+  - price on the left with the star rating on the right of the same row (rating comes only from your reviews app)
+  - description, then a hairline
+  - **COLOUR**, with the chosen colour named on the right, and round swatches with a ring on the selected one
+  - **SELECT SIZE**, with the size guide link on the right, and five equal square boxes (sold-out sizes crossed out)
+  - another hairline
+  - quantity box, ADD TO BAG and a square wishlist button
+  - rose "Low stock — only 4 left in Rosewood, S." note, shown only when stock is low
+  - uppercase accordions with chevrons: Delivery · Returns · Garment care · Product details · Materials · Fit & sizing
 - Sticky add-to-bag bar on mobile.
-- Then:
+- Then, in order:
+  - Fit & care
+  - **Frequently bought together**
+  - trust strip
   - Occasion edit promo
   - Complete the look
+  - Lookbook ("Ways to wear it")
+  - Size finder
   - Customer reviews (app)
+  - FAQ
   - You may also like
   - Recently viewed
+  - dark newsletter
+
+**Colour swatches:** Shopify's swatch data (category metafields) is used when set. Otherwise the colour comes from *Theme settings › Colour swatches* (one "Name: #hex" per line, with common fashion colours included), or from the colour name itself (e.g. navy, teal). This applies to options named Color, Colour or Shade.
+
+**Frequently bought together:** this product plus up to 3 companions, each with a checkbox, a live total (with the compare-at total) and one "Add selected to bag" request. It follows the main product's chosen variant. Companions come from, in order:
+1. the product metafield `custom.frequently_bought_together` (list of products)
+2. products picked in the section
+3. Shopify's complementary recommendations (set them up in Search & Discovery), then related ones
+4. optionally, store products, so a new store isn't empty
 
 **Collection:**
 - Dark photo banner with breadcrumb
