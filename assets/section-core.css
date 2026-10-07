@@ -230,3 +230,11 @@ a.trust-strip__title:hover { text-decoration: underline; }
 
 /* Testimonials: one column on phones (must follow the base .quotes rule above) */
 @media (max-width: 749px) { .quotes { grid-template-columns: minmax(0, 1fr); } }
+
+/* Pandora: joined field on the dark newsletter band (Canva collection page) */
+.nl-band--field-box.color-scheme-6 .nl-form__field { gap: 0; }
+.nl-band--field-box.color-scheme-6 .input { border-color: #aaa; background: transparent; color: #fff; }
+.nl-band--field-box.color-scheme-6 .btn { --_bg: #fff; --_fg: #111; --_bd: #fff; padding-inline: 22px; }
+.nl-band--field-box.color-scheme-6 .btn:hover { --_bg: var(--action); --_bd: var(--action); --_fg: #fff; }
+.nl-band.color-scheme-6 .nl-band__text { color: #d6d0cb; }
+@media (max-width: 749px) { .nl-band--field-box.color-scheme-6 .nl-form__field { flex-direction: column; } }

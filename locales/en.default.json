@@ -137,9 +137,9 @@
   },
   "collections": {
     "all_collections": "Collections",
-    "apply": "Apply filters",
+    "apply": "Apply",
     "categories": "Categories",
-    "clear": "Clear",
+    "clear": "Clear all",
     "empty_text": "Try clearing a filter, or explore the full collection.",
     "empty_title": "No pieces found",
     "filters": "Filters",
@@ -149,7 +149,7 @@
       "one": "{{ count }} product",
       "other": "{{ count }} products"
     },
-    "refine": "Filter",
+    "refine": "Refine",
     "remove_filter": "Remove filter",
     "sort_by": "Sort by",
     "to": "To",

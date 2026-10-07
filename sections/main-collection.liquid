@@ -36,17 +36,17 @@
             </nav>
           {%- endif -%}
           <div class="coll__tools">
-            <p class="coll__bar-count" role="status">{{ 'collections.product_count' | t: count: collection.products_count }}</p>
+            <p class="coll__bar-count" role="status">{{ 'collections.pieces' | t: count: collection.products_count }}</p>
             <div class="coll__actions">
-              {%- if show_filters -%}
-                <button class="coll__filter-btn" type="button" data-filter-open aria-controls="FilterDrawer" aria-expanded="false">{% render 'icon', name: 'filter', size: 15 %}<span>{{ 'collections.filter_sort' | t }}</span></button>
-              {%- endif -%}
               {%- if s.enable_sorting -%}
                 {%- assign sort_by = collection.sort_by | default: collection.default_sort_by -%}
-                <label class="visually-hidden" for="SortBy-{{ section.id }}">{{ 'collections.sort_by' | t }}</label>
+                <label class="coll__sort-label" for="SortBy-{{ section.id }}">{{ 'collections.sort_by' | t }}</label>
                 <select class="select select--sm coll__sort-select" id="SortBy-{{ section.id }}" name="sort_by" form="FacetsForm" data-facet-input>
                   {%- for option in collection.sort_options -%}<option value="{{ option.value | escape }}"{% if option.value == sort_by %} selected{% endif %}>{{ option.name | escape }}</option>{%- endfor -%}
                 </select>
+              {%- endif -%}
+              {%- if show_filters -%}
+                <button class="coll__filter-btn" type="button" data-filter-open aria-controls="FilterDrawer" aria-expanded="false">{% render 'icon', name: 'filter', size: 15 %}<span>{{ 'collections.filter_sort' | t }}</span></button>
               {%- endif -%}
               {%- if s.show_density -%}
                 <div class="coll__density" role="group" aria-label="{{ 'collections.grid_density' | t }}">
@@ -168,7 +168,7 @@
                   </li>
                 {%- endfor -%}
               </ul>
-              {%- render 'pagination', paginate: paginate, anchor: '#ProductGrid', load_more: s.load_more, show_progress: true -%}
+              {%- render 'pagination', paginate: paginate, anchor: '#ProductGrid', load_more: s.load_more, show_progress: false -%}
             {%- else -%}
               <div class="empty">
                 <div class="empty__art">{%- render 'cosmetic-art', name: 'chair' -%}</div>

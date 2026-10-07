@@ -1,16 +1,65 @@
 {
   "sections": {
     "banner": {
-      "type": "collection-hero",
-      "settings": {
-        "layout": "overlay",
-        "show_breadcrumb": true,
-        "kicker": "",
-        "support": "",
-        "link_label": "",
-        "show_count": false,
-        "color_scheme": "scheme-6"
-      }
+      "type": "collection-banner",
+      "settings": {}
+    },
+    "categories": {
+      "type": "category-bar",
+      "settings": {},
+      "blocks": {
+        "link_1": {
+          "type": "link",
+          "settings": {
+            "label": "All Women"
+          }
+        },
+        "link_2": {
+          "type": "link",
+          "settings": {
+            "label": "New In"
+          }
+        },
+        "link_3": {
+          "type": "link",
+          "settings": {
+            "label": "Dresses"
+          }
+        },
+        "link_4": {
+          "type": "link",
+          "settings": {
+            "label": "Tops"
+          }
+        },
+        "link_5": {
+          "type": "link",
+          "settings": {
+            "label": "Shoes"
+          }
+        },
+        "link_6": {
+          "type": "link",
+          "settings": {
+            "label": "Bags"
+          }
+        },
+        "link_7": {
+          "type": "link",
+          "settings": {
+            "label": "Sale"
+          }
+        }
+      },
+      "block_order": [
+        "link_1",
+        "link_2",
+        "link_3",
+        "link_4",
+        "link_5",
+        "link_6",
+        "link_7"
+      ]
     },
     "intro": {
       "type": "rich-text",
@@ -59,52 +108,11 @@
         "quick_add_position": "overlay",
         "per_page": 12,
         "load_more": true,
-        "show_density": false
+        "show_density": false,
+        "open_filters": 6
       },
       "blocks": {
-        "tab_1": {
-          "type": "tab",
-          "settings": {
-            "label": "All Women"
-          }
-        },
-        "tab_2": {
-          "type": "tab",
-          "settings": {
-            "label": "New In"
-          }
-        },
-        "tab_3": {
-          "type": "tab",
-          "settings": {
-            "label": "Dresses"
-          }
-        },
-        "tab_4": {
-          "type": "tab",
-          "settings": {
-            "label": "Tops"
-          }
-        },
-        "tab_5": {
-          "type": "tab",
-          "settings": {
-            "label": "Shoes"
-          }
-        },
-        "tab_6": {
-          "type": "tab",
-          "settings": {
-            "label": "Bags"
-          }
-        },
-        "tab_7": {
-          "type": "tab",
-          "settings": {
-            "label": "Sale"
-          }
-        },
-        "promo_8": {
+        "promo_1": {
           "type": "promo",
           "settings": {
             "style": "overlay",
@@ -120,14 +128,7 @@
         }
       },
       "block_order": [
-        "tab_1",
-        "tab_2",
-        "tab_3",
-        "tab_4",
-        "tab_5",
-        "tab_6",
-        "tab_7",
-        "promo_8"
+        "promo_1"
       ]
     },
     "recent": {
@@ -205,6 +206,7 @@
   },
   "order": [
     "banner",
+    "categories",
     "intro",
     "grid",
     "recent",

@@ -137,16 +137,17 @@ write('templates/product.json', [
         "text": "", "placeholder": "Your email address", "button_label": "Subscribe", "color_scheme": "scheme-6"})),
 ])
 
-# ---------- COLLECTION ----------
-tabs = [{"type": "tab", "settings": {"label": l}} for l in ['All Women', 'New In', 'Dresses', 'Tops', 'Shoes', 'Bags', 'Sale']]
+# ---------- COLLECTION (Canva order) ----------
+catlink = lambda l: {"type": "link", "settings": {"label": l}}
 write('templates/collection.json', [
-    ("banner", sec('collection-hero', settings={"layout": "overlay", "show_breadcrumb": True, "kicker": "", "support": "", "link_label": "", "show_count": False, "color_scheme": "scheme-6"})),
+    ("banner", sec('collection-banner')),
+    ("categories", sec('category-bar', blocks=[catlink(l) for l in ['All Women', 'New In', 'Dresses', 'Tops', 'Shoes', 'Bags', 'Sale']])),
     ("intro", sec('rich-text', settings={"alignment": "center", "width": 700, "card": False, "color_scheme": "scheme-1", "section_scheme": "scheme-1"}, blocks=[
         {"type": "kicker", "settings": {"text": "The collection"}},
         {"type": "heading", "settings": {"heading": "The Women’s Edit", "size": "section"}},
         {"type": "text", "settings": {"text": "<p>A study in modern proportion, tactile fabric, and pieces that make getting dressed feel instinctive.</p>"}}])),
     ("grid", sec('main-collection', settings={"filter_layout": "sidebar", "columns": 4, "columns_mobile": "2", "card_style": "plain", "image_ratio": "portrait34",
-        "quick_add_position": "overlay", "per_page": 12, "load_more": True, "show_density": False}, blocks=tabs + [
+        "quick_add_position": "overlay", "per_page": 12, "load_more": True, "show_density": False, "open_filters": 6}, blocks=[
         {"type": "promo", "settings": {"style": "overlay", "position": 5, "width": "half", "kicker": "", "heading": "Made for every moment",
             "text": "<p>Effortless pieces for the places you are going — and the ones you discover along the way.</p>", "link_label": "Shop the edit", "link": NEW, "color_scheme": "scheme-8"}}])),
     ("recent", sec('recently-viewed', settings={"kicker": "", "heading": "Recently Viewed", "link_label": "", "color_scheme": "scheme-3"})),

@@ -88,18 +88,20 @@ Built from the Canva site `pandora-fashi-shopify-homepage` (home, product page, 
 3. Shopify's complementary recommendations (set them up in Search & Discovery), then related ones
 4. optionally, store products, so a new store isn't empty
 
-**Collection:**
-- Dark photo banner with breadcrumb
-- Category tabs (All Women, New In, Dresses, Tops, Shoes, Bags, Sale)
-- "The Women's Edit" intro
-- Toolbar (count, sort, filter)
-- Filter sidebar (Shopify filters)
-- 4-column grid with hover image and quick add
-- Overlay promo tile ("Made for every moment", 2 columns wide)
-- Load more
-- Recently viewed
-- Newsletter
-- Trust strip
+**Collection** (laid out as the Canva page):
+- **Full-width collection banner:** darkened photo, with "HOME / WOMEN" breadcrumb, large serif title and description in the bottom-left. It uses the collection's own title, description and image.
+- **Category bar:** a centred row of small uppercase links, with the current collection underlined. It scrolls sideways on phones.
+- **"The Women's Edit" intro.**
+- **Toolbar** between two hairlines:
+  - "12 PIECES" on the left
+  - "SORT BY" with an underlined select, and a "FILTER" text button, on the right
+- **"Refine" sidebar** (220px): filter groups separated by hairlines, colour swatches, price, and Clear all / Apply side by side.
+  - On desktop the Filter button hides or shows the sidebar.
+  - On tablets and phones it opens as a drawer.
+- **4-column grid:** 3:4 photos with a second photo on hover, black "New" / rose "Sale" badges, a round wishlist heart and a quick-add bar that slides up.
+- **Promo tile:** "Made for every moment" overlay, 2 columns wide.
+- **Load more:** "01 02 03" page numbers above a dark LOAD MORE button. Products are added without reloading the page.
+- **Recently viewed, newsletter, trust strip:** Recently viewed on soft stone, a dark newsletter with a joined email field and white button, then the trust strip.
 
 ### Pandora sections
 - **Split hero:** photo beside a tinted copy panel, with two buttons. The photo stacks first on phones and can have its own mobile image.
