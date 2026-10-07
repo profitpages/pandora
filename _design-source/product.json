@@ -1,0 +1,858 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "add-bag-button": {
+  "text": "ADD TO BAG",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "announcement-section": {
+  "colors": {
+   "E": "#111111"
+  }
+ },
+ "announcement-text": {
+  "text": "Free shipping on orders over $75 | New arrivals every week",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "breadcrumb-section": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "colour-label": {
+  "text": "Colour",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "complete-look-eyebrow": {
+  "text": "Styling notes",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#706b66"
+  }
+ },
+ "complete-look-heading": {
+  "text": "Complete the look",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "complete-look-section": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "copyright-text": {
+  "text": "© 2026 Pandora Fashi. All rights reserved.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#beb7b1"
+  }
+ },
+ "crumb-dresses": {
+  "text": "Dresses",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "crumb-home": {
+  "text": "Home",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "crumb-product": {
+  "text": "The Atelier Slip Dress",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#706b66"
+  }
+ },
+ "crumb-women": {
+  "text": "Women",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "delivery-copy": {
+  "text": "Free shipping on orders over $75. Orders are carefully packed and dispatched within 1–2 business days.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "delivery-title": {
+  "text": "Delivery",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "details-copy": {
+  "text": "A considered occasion piece with a cowl neckline, slender adjustable straps and a skim-the-body bias cut.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "details-section": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "details-title": {
+  "text": "Product details",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "fit-copy": {
+  "text": "Designed for a close, fluid fit. Take your regular size. Model is 178 cm and wears a size S.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "fit-title": {
+  "text": "Fit & sizing",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-about-1": {
+  "text": "Our Story",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-about-2": {
+  "text": "Journal",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-about-3": {
+  "text": "Careers",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-about-title": {
+  "text": "About",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#faf8f5"
+  }
+ },
+ "footer-contact-1": {
+  "text": "hello@pandorafashi.com",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-contact-2": {
+  "text": "+1 212 555 0188",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-contact-title": {
+  "text": "Contact",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#faf8f5"
+  }
+ },
+ "footer-help-1": {
+  "text": "Shipping & Returns",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-help-2": {
+  "text": "Size Guide",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-help-3": {
+  "text": "Contact Us",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-help-title": {
+  "text": "Help",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#faf8f5"
+  }
+ },
+ "footer-section": {
+  "colors": {
+   "E": "#111111"
+  }
+ },
+ "footer-shop-1": {
+  "text": "New In",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-shop-2": {
+  "text": "Women",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-shop-3": {
+  "text": "Accessories",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d8d1ca"
+  }
+ },
+ "footer-shop-title": {
+  "text": "Shop",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#faf8f5"
+  }
+ },
+ "gallery-main-1": {},
+ "gallery-main-2": {},
+ "gallery-main-3": {},
+ "gallery-section": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "gallery-thumb-1": {},
+ "gallery-thumb-2": {},
+ "gallery-thumb-3": {},
+ "garment-care-copy": {
+  "text": "Dry clean only. Steam gently and store on a padded hanger to preserve the satin finish.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "garment-care-title": {
+  "text": "Garment care",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-add-1": {
+  "text": "QUICK ADD",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-add-2": {
+  "text": "QUICK ADD",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-add-3": {
+  "text": "QUICK ADD",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-add-4": {
+  "text": "QUICK ADD",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-image-1": {},
+ "look-image-2": {},
+ "look-image-3": {},
+ "look-image-4": {},
+ "look-name-1": {
+  "text": "Sculpted Hoop Earrings",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-name-2": {
+  "text": "The Small Evening Bag",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-name-3": {
+  "text": "Barely There Heels",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-name-4": {
+  "text": "The Silk Keepsake Scarf",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-price-1": {
+  "text": "$42.00",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-price-2": {
+  "text": "$98.00",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-price-3": {
+  "text": "$114.00",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "look-price-4": {
+  "text": "$36.00",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "low-stock-note": {
+  "text": "Low stock — only 4 left in Rosewood, size S.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#b57670"
+  }
+ },
+ "materials-copy": {
+  "text": "100% recycled polyester satin. Lightweight, softly lustrous and selected for its elegant drape.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "materials-title": {
+  "text": "Materials",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "mobile-accessories": {
+  "text": "Accessories",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "mobile-add-bag-button": {
+  "text": "ADD TO BAG",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "mobile-men": {
+  "text": "Men",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "mobile-new": {
+  "text": "New In",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "mobile-sale": {
+  "text": "Sale",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#b57670"
+  }
+ },
+ "mobile-women": {
+  "text": "Women",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "nav-accessories": {
+  "text": "Accessories",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "nav-men": {
+  "text": "Men",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "nav-new": {
+  "text": "New In",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "nav-sale": {
+  "text": "Sale",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#b57670"
+  }
+ },
+ "nav-women": {
+  "text": "Women",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "newsletter-email": {
+  "text": "Your email address",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "newsletter-eyebrow": {
+  "text": "A note from Pandora Fashi",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#cbb2af"
+  }
+ },
+ "newsletter-heading": {
+  "text": "Get 10% off your first order",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#faf8f5"
+  }
+ },
+ "newsletter-section": {
+  "colors": {
+   "E": "#111111"
+  }
+ },
+ "options-section": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "payment-icons": {
+  "text": "VISA · MASTERCARD · AMEX · PAYPAL",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#beb7b1"
+  }
+ },
+ "product-category": {
+  "text": "Evening Collection",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#706b66"
+  }
+ },
+ "product-description": {
+  "text": "A fluid, bias-cut slip dress made for candlelit rooms and long evenings. Cut from luminous satin with a softly draped neckline and a graceful midi hem.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "product-info-section": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "product-price": {
+  "text": "$128.00",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "product-title": {
+  "text": "The Atelier Slip Dress",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "promo-button": {
+  "text": "DISCOVER THE EDIT",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "promo-copy": {
+  "text": "From late dinners to unforgettable entrances, discover pieces that turn getting dressed into a ritual.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "promo-eyebrow": {
+  "text": "The Occasion Edit",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "promo-heading": {
+  "text": "Designed for your next occasion",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "promo-image": {},
+ "promo-section": {
+  "colors": {
+   "E": "#e7ded8"
+  }
+ },
+ "purchase-section": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "recommended-eyebrow": {
+  "text": "You may also like",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#706b66"
+  }
+ },
+ "recommended-heading": {
+  "text": "Recently viewed",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recommended-image-1": {},
+ "recommended-image-2": {},
+ "recommended-image-3": {},
+ "recommended-image-4": {},
+ "recommended-name-1": {
+  "text": "The Column Blazer",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recommended-name-2": {
+  "text": "The Wide Leg Trouser",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recommended-name-3": {
+  "text": "The Fine Knit Tank",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recommended-name-4": {
+  "text": "The Longline Coat",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recommended-price-1": {
+  "text": "$164.00",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recommended-price-2": {
+  "text": "$92.00",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recommended-price-3": {
+  "text": "$58.00",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recommended-price-4": {
+  "text": "$198.00",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recommended-section": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "returns-copy": {
+  "text": "Returns are accepted within 30 days of delivery, provided your piece is unworn and returned with original tags.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "returns-title": {
+  "text": "Returns",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "review-card-1": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "review-card-2": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "review-card-3": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "review-copy-1": {
+  "text": "The drape is exquisite. It feels effortless but looks completely considered — my new go-to for dinner plans.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "review-copy-2": {
+  "text": "Beautiful weight to the fabric and the Rosewood shade is even richer in person. True to size.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "review-copy-3": {
+  "text": "I styled it with boots and a blazer for a gallery opening. So many compliments, and incredibly comfortable.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "review-name-1": {
+  "text": "Amelia R. · Verified buyer",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "review-name-2": {
+  "text": "Priya S. · Verified buyer",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "review-name-3": {
+  "text": "Zoë M. · Verified buyer",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "review-stars-1": {
+  "text": "★★★★★",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "review-stars-2": {
+  "text": "★★★★★",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "review-stars-3": {
+  "text": "★★★★★",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "review-summary": {
+  "text": "4.9 · 32 Reviews",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "reviews-eyebrow": {
+  "text": "Worn and loved",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#514d49"
+  }
+ },
+ "reviews-heading": {
+  "text": "Customer reviews",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "reviews-score": {
+  "text": "★★★★★  4.9 out of 5 · 32 reviews",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "reviews-section": {
+  "colors": {
+   "E": "#f1ece6"
+  }
+ },
+ "shipping-section": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "site-header": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "site-logo": {
+  "text": "PANDORA FASHI",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "size-guide-link": {
+  "text": "Size guide",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "size-l": {
+  "text": "L",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "size-label": {
+  "text": "Select size",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "size-m": {
+  "text": "M",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "size-s": {
+  "text": "S",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "size-xl": {
+  "text": "XL",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "size-xs": {
+  "text": "XS",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "subscribe-button": {
+  "text": "SUBSCRIBE",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#faf8f5"
+  }
+ },
+ "write-review-button": {
+  "text": "WRITE A REVIEW",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ }
+}

@@ -1,0 +1,324 @@
+===== home
+announcement-text | Free shipping on orders over $75 | New arrivals every week
+best-kicker | The icons
+best-link | Shop All
+best-product-1-name | Merino Crew
+best-product-1-price | $86.00
+best-product-1-quick | QUICK ADD
+best-product-2-name | Bias Midi Skirt
+best-product-2-price | $78.00
+best-product-2-quick | QUICK ADD
+best-product-3-name | Soft Structure Jacket
+best-product-3-price | $148.00
+best-product-3-quick | QUICK ADD
+best-product-4-name | Essential Cotton Shirt
+best-product-4-price | $64.00
+best-product-4-quick | QUICK ADD
+best-title | Best Sellers
+categories-kicker | Explore the collection
+categories-link | View All
+categories-title | Shop by Category
+category-bags-label | Bags
+category-dresses-label | Dresses
+category-shoes-label | Shoes
+category-tops-label | Tops
+footer-about-1 | Our Story
+footer-about-2 | Journal
+footer-about-3 | Careers
+footer-about-title | About
+footer-contact-email | hello@pandorafashi.com
+footer-contact-title | Contact
+footer-copyright | © 2026 Pandora Fashi. All rights reserved.
+footer-help-1 | Shipping & Delivery
+footer-help-2 | Returns
+footer-help-3 | Size Guide
+footer-help-title | Help
+footer-logo | PANDORA FASHI
+footer-shop-1 | New In
+footer-shop-2 | Women
+footer-shop-3 | Men
+footer-shop-title | Shop
+footer-tagline | Contemporary fashion, thoughtfully chosen for every day.
+hero-description | Considered contemporary fashion, designed for the pieces you reach for again and again.
+hero-kicker | Autumn / Winter 2026
+hero-men-button | SHOP MEN
+hero-title | The New Season Edit
+hero-women-button | SHOP WOMEN
+instagram-kicker | Follow along
+instagram-title | @pandorafashi
+logo-text | PANDORA FASHI
+mobile-nav-accessories | Accessories
+mobile-nav-men | Men
+mobile-nav-new | New In
+mobile-nav-sale | Sale
+mobile-nav-women | Women
+nav-accessories | Accessories
+nav-men | Men
+nav-new | New In
+nav-sale | Sale
+nav-women | Women
+new-arrivals-kicker | Just landed
+new-arrivals-title | New Arrivals
+new-product-1-badge | New
+new-product-1-name | Studio Trench Coat
+new-product-1-price | $168.00
+new-product-2-badge | New
+new-product-2-name | Tailored Blazer
+new-product-2-price | $132.00
+new-product-3-badge | New
+new-product-3-name | Draped Day Dress
+new-product-3-price | $118.00
+new-product-4-badge | New
+new-product-4-name | Wide Leg Denim
+new-product-4-price | $94.00
+newsletter-button | SUBSCRIBE
+newsletter-copy | Join for first access to new collections, considered edits, and private offers.
+newsletter-help-text | By subscribing, you agree to receive email updates. You can unsubscribe at any time.
+newsletter-input | Enter your email address
+newsletter-kicker | A note from us
+newsletter-label | Email address
+newsletter-title | Get 10% off your first order
+review-1-name | — Amelia R.
+review-1-quote | “The pieces feel considered without trying too hard. I wear my blazer everywhere.”
+review-2-name | — James T.
+review-2-quote | “Beautiful fabric, clean fit, and the kind of quality that makes getting dressed easy.”
+review-3-name | — Sofia M.
+review-3-quote | “Pandora Fashi has become my first stop whenever I want something quietly special.”
+reviews-kicker | From our community
+reviews-title | Words We Keep
+sale-promo-button | SHOP THE SALE
+sale-promo-description | A considered selection of seasonal pieces, now with a little more room to discover.
+sale-promo-kicker | Limited time
+sale-promo-title | Summer Sale – Up to 40% Off
+story-copy | Pandora Fashi creates contemporary pieces that sit naturally in a well-lived wardrobe. Thoughtful cuts, tactile fabrics, and an instinct for the unexpected make every col
+story-kicker | Our point of view
+story-link | OUR STORY
+story-signature | Pandora
+story-title | Made for your real life, beautifully.
+trust-payment-text | Secure Payment
+trust-returns-text | Easy Returns
+trust-shipping-text | Free Shipping
+trust-support-text | 24/7 Support
+===== product
+add-bag-button | ADD TO BAG
+announcement-text | Free shipping on orders over $75 | New arrivals every week
+colour-label | Colour
+complete-look-eyebrow | Styling notes
+complete-look-heading | Complete the look
+copyright-text | © 2026 Pandora Fashi. All rights reserved.
+crumb-dresses | Dresses
+crumb-home | Home
+crumb-product | The Atelier Slip Dress
+crumb-women | Women
+delivery-copy | Free shipping on orders over $75. Orders are carefully packed and dispatched within 1–2 business days.
+delivery-title | Delivery
+details-copy | A considered occasion piece with a cowl neckline, slender adjustable straps and a skim-the-body bias cut.
+details-title | Product details
+fit-copy | Designed for a close, fluid fit. Take your regular size. Model is 178 cm and wears a size S.
+fit-title | Fit & sizing
+footer-about-1 | Our Story
+footer-about-2 | Journal
+footer-about-3 | Careers
+footer-about-title | About
+footer-contact-1 | hello@pandorafashi.com
+footer-contact-2 | +1 212 555 0188
+footer-contact-title | Contact
+footer-help-1 | Shipping & Returns
+footer-help-2 | Size Guide
+footer-help-3 | Contact Us
+footer-help-title | Help
+footer-shop-1 | New In
+footer-shop-2 | Women
+footer-shop-3 | Accessories
+footer-shop-title | Shop
+garment-care-copy | Dry clean only. Steam gently and store on a padded hanger to preserve the satin finish.
+garment-care-title | Garment care
+look-add-1 | QUICK ADD
+look-add-2 | QUICK ADD
+look-add-3 | QUICK ADD
+look-add-4 | QUICK ADD
+look-name-1 | Sculpted Hoop Earrings
+look-name-2 | The Small Evening Bag
+look-name-3 | Barely There Heels
+look-name-4 | The Silk Keepsake Scarf
+look-price-1 | $42.00
+look-price-2 | $98.00
+look-price-3 | $114.00
+look-price-4 | $36.00
+low-stock-note | Low stock — only 4 left in Rosewood, size S.
+materials-copy | 100% recycled polyester satin. Lightweight, softly lustrous and selected for its elegant drape.
+materials-title | Materials
+mobile-accessories | Accessories
+mobile-add-bag-button | ADD TO BAG
+mobile-men | Men
+mobile-new | New In
+mobile-sale | Sale
+mobile-women | Women
+nav-accessories | Accessories
+nav-men | Men
+nav-new | New In
+nav-sale | Sale
+nav-women | Women
+newsletter-email | Your email address
+newsletter-eyebrow | A note from Pandora Fashi
+newsletter-heading | Get 10% off your first order
+payment-icons | VISA · MASTERCARD · AMEX · PAYPAL
+product-category | Evening Collection
+product-description | A fluid, bias-cut slip dress made for candlelit rooms and long evenings. Cut from luminous satin with a softly draped neckline and a graceful midi hem.
+product-price | $128.00
+product-title | The Atelier Slip Dress
+promo-button | DISCOVER THE EDIT
+promo-copy | From late dinners to unforgettable entrances, discover pieces that turn getting dressed into a ritual.
+promo-eyebrow | The Occasion Edit
+promo-heading | Designed for your next occasion
+recommended-eyebrow | You may also like
+recommended-heading | Recently viewed
+recommended-name-1 | The Column Blazer
+recommended-name-2 | The Wide Leg Trouser
+recommended-name-3 | The Fine Knit Tank
+recommended-name-4 | The Longline Coat
+recommended-price-1 | $164.00
+recommended-price-2 | $92.00
+recommended-price-3 | $58.00
+recommended-price-4 | $198.00
+returns-copy | Returns are accepted within 30 days of delivery, provided your piece is unworn and returned with original tags.
+returns-title | Returns
+review-copy-1 | The drape is exquisite. It feels effortless but looks completely considered — my new go-to for dinner plans.
+review-copy-2 | Beautiful weight to the fabric and the Rosewood shade is even richer in person. True to size.
+review-copy-3 | I styled it with boots and a blazer for a gallery opening. So many compliments, and incredibly comfortable.
+review-name-1 | Amelia R. · Verified buyer
+review-name-2 | Priya S. · Verified buyer
+review-name-3 | Zoë M. · Verified buyer
+review-stars-1 | ★★★★★
+review-stars-2 | ★★★★★
+review-stars-3 | ★★★★★
+review-summary | 4.9 · 32 Reviews
+reviews-eyebrow | Worn and loved
+reviews-heading | Customer reviews
+reviews-score | ★★★★★  4.9 out of 5 · 32 reviews
+site-logo | PANDORA FASHI
+size-guide-link | Size guide
+size-l | L
+size-label | Select size
+size-m | M
+size-s | S
+size-xl | XL
+size-xs | XS
+subscribe-button | SUBSCRIBE
+write-review-button | WRITE A REVIEW
+===== collection
+announcement-bar | Free shipping on orders over $75 | New arrivals every week
+apply-filters | Apply filters
+brand-logo | PANDORA FASHI
+breadcrumb | Home / Women
+cat-all | All Women
+cat-bags | Bags
+cat-dresses | Dresses
+cat-new | New In
+cat-sale | Sale
+cat-shoes | Shoes
+cat-tops | Tops
+clear-filters | Clear all
+copyright | © 2026 Pandora Fashi. All rights reserved.
+filter-availability-title | Availability
+filter-category-title | Category
+filter-colour-title | Colour
+filter-heading | Refine
+filter-price-title | Price
+filter-size-title | Size
+filter-toggle | FILTER
+footer-about-1 | Our Story
+footer-about-2 | Journal
+footer-about-3 | Careers
+footer-about-title | About
+footer-contact-1 | hello@pandorafashi.example
+footer-contact-2 | Mon–Fri, 9am–5pm
+footer-contact-title | Contact
+footer-description | Modern essentials, considered slowly and worn often.
+footer-help-1 | Shipping & Returns
+footer-help-2 | Size Guide
+footer-help-3 | Contact Us
+footer-help-title | Help
+footer-logo | PANDORA FASHI
+footer-shop-1 | New In
+footer-shop-2 | Women
+footer-shop-3 | Accessories
+footer-shop-title | Shop
+hero-copy | Considered contemporary essentials designed to move with you, season after season.
+hero-heading | Women’s Collection
+intro-copy | A study in modern proportion, tactile fabric, and pieces that make getting dressed feel instinctive.
+intro-heading | The Women’s Edit
+intro-kicker | The collection
+load-more | LOAD MORE
+nav-accessories | Accessories
+nav-men | Men
+nav-new | New In
+nav-sale | Sale
+nav-women | Women
+newsletter-copy | Sign up for new arrivals, private edits and considered inspiration.
+newsletter-heading | Get 10% off your first order
+p1-badge | New
+p1-name | Silk Column Dress
+p1-price | $168
+p1-quick | Quick Add
+p10-name | Utility Jumpsuit
+p10-price | $185
+p10-quick | Quick Add
+p11-badge | Sale
+p11-compare | $105
+p11-name | Gathered Blouse
+p11-price | $78
+p11-quick | Quick Add
+p12-name | Relaxed Denim
+p12-price | $125
+p12-quick | Quick Add
+p2-badge | New
+p2-name | Sculpted Blazer
+p2-price | $220
+p2-quick | Quick Add
+p3-name | Second Skin Top
+p3-price | $78
+p3-quick | Quick Add
+p4-badge | Sale
+p4-compare | $155
+p4-name | Tailored Wide Leg Trouser
+p4-price | $118
+p4-quick | Quick Add
+p5-badge | New
+p5-name | Longline Coat
+p5-price | $310
+p5-quick | Quick Add
+p6-name | Bias Midi Skirt
+p6-price | $132
+p6-quick | Quick Add
+p7-name | Soft Structure Knit
+p7-price | $110
+p7-quick | Quick Add
+p8-badge | New
+p8-name | Pointed Heel
+p8-price | $146
+p8-quick | Quick Add
+p9-name | Atelier Shoulder Bag
+p9-price | $190
+p9-quick | Quick Add
+payment-icons | VISA  ·  MC  ·  AMEX  ·  PAYPAL
+privacy-copy | By subscribing, you agree to receive Pandora Fashi news. You can unsubscribe at any time.
+product-count | 12 pieces
+promo-copy | Effortless pieces for the places you are going — and the ones you discover along the way.
+promo-heading | Made for every moment
+promo-link | SHOP THE EDIT
+r1-name | Mini Handle Bag
+r1-price | $95
+r2-name | Orbital Earrings
+r2-price | $42
+r3-name | Silk Square Scarf
+r3-price | $55
+r4-name | Oval Frame Sunglasses
+r4-price | $89
+recent-heading | Recently Viewed
+sort-label | Sort by
+subscribe-button | SUBSCRIBE
+trust-payment | Secure Payment
+trust-returns | Easy Returns
+trust-shipping | Free Shipping
+trust-support | 24/7 Support

@@ -1,0 +1,427 @@
+<!-- fonts: fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap -->
+<style>
+    :root { --ink:#111111; --paper:#faf8f5; --gold:#b28a5a; --line:#dcd7d0; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter,sans-serif; color:var(--ink); background:var(--paper); }
+    .serif { font-family:"Playfair Display",serif; }
+    .site-width { width:100%; max-width:1344px; margin:0 auto; padding-left:48px; padding-right:48px; }
+    .section-space { padding-top:80px; padding-bottom:80px; }
+    .editorial-grid { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:24px; }
+    .eyebrow { font-size:11px; letter-spacing:.18em; text-transform:uppercase; font-weight:600; }
+    .button { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:15px 23px; min-height:48px; border:1px solid var(--ink); font-size:11px; letter-spacing:.15em; font-weight:700; text-transform:uppercase; transition:background .25s,color .25s,transform .25s; }
+    .button:hover { transform:translateY(-2px); }
+    .button-dark { background:var(--ink); color:#fff; }
+    .button-dark:hover { background:var(--gold); border-color:var(--gold); }
+    .button-light { background:transparent; color:var(--ink); }
+    .button-light:hover { background:#fff; }
+    .icon-button { display:inline-flex; align-items:center; justify-content:center; width:38px; height:38px; border:0; background:transparent; color:var(--ink); transition:color .2s,background .2s; }
+    .icon-button:hover { color:var(--gold); background:#f0ece6; }
+    .icon-button:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+    .image-frame { overflow:hidden; background:#ece7e0; }
+    .image-frame img { width:100%; height:100%; object-fit:cover; transition:transform .6s cubic-bezier(.2,.7,.2,1); }
+    .category-card:hover img { transform:scale(1.055); }
+    .product-card:hover .product-image img { transform:scale(1.035); }
+    .product-card:hover .quick-add { opacity:1; transform:translateY(0); }
+    .nav-link { position:relative; font-size:11px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; }
+    .nav-link:after { content:""; position:absolute; left:0; bottom:-7px; width:0; height:1px; background:var(--ink); transition:width .2s; }
+    .nav-link:hover:after { width:100%; }
+    .star-row { color:var(--gold); display:flex; gap:2px; }
+    .toast { position:fixed; z-index:60; right:24px; bottom:24px; background:#111; color:#fff; padding:14px 18px; font-size:12px; box-shadow:0 12px 40px rgba(0,0,0,.18); transform:translateY(130%); opacity:0; transition:.3s; }
+    .toast.show { transform:translateY(0); opacity:1; }
+    .mobile-menu { max-height:0; overflow:hidden; transition:max-height .35s ease; border-top:1px solid transparent; }
+    .mobile-menu.open { max-height:330px; border-color:var(--line); }
+    .signature { font-family:"Playfair Display",serif; font-size:42px; font-style:italic; line-height:1; }
+    @media (max-width:767px) {
+      .site-width { padding-left:20px; padding-right:20px; }
+      .section-space { padding-top:52px; padding-bottom:52px; }
+      .desktop-nav, .desktop-actions { display:none; }
+      .hero-copy { padding:48px 25px; }
+      .hero-visual { min-height:450px; }
+      .hero-copy h1 { font-size:42px!important; }
+      .promo-copy { padding:50px 28px; }
+      .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:38px 22px!important; }
+    }
+    @media (min-width:768px) {
+      .mobile-toggle, .mobile-menu { display:none; }
+    }
+  </style>
+<body data-template-id="__page-root" class="w-full">
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<aside data-template-id="announcement-bar" class="canva-banner bg-black text-white text-center px-4 py-2">
+<p data-template-id="announcement-text" class="canva-text text-[10px] tracking-[.15em] uppercase"></p>
+</aside>
+<header data-template-id="header-section" class="canva-header sticky top-0 z-40 bg-[#faf8f5] border-b border-[#dcd7d0]">
+<div class="site-width">
+<div class="h-[74px] flex items-center justify-between"><a href="#top" data-template-id="logo-text" class="canva-link serif text-[22px] tracking-[.08em] font-semibold whitespace-nowrap"></a>
+<nav class="desktop-nav flex items-center gap-8" aria-label="Primary navigation"><a href="#new" data-template-id="nav-new" class="canva-link nav-link"></a>
+<a href="#women" data-template-id="nav-women" class="canva-link nav-link"></a>
+<a href="#men" data-template-id="nav-men" class="canva-link nav-link"></a>
+<a href="#accessories" data-template-id="nav-accessories" class="canva-link nav-link"></a>
+<a href="#sale" data-template-id="nav-sale" class="canva-link nav-link"></a>
+</nav>
+<div class="desktop-actions flex items-center gap-1"><button class="icon-button" type="button" aria-label="Search" onclick="showToast('Search is ready for your next collection.')"><i data-lucide="search" width="19"></i></button>
+<button class="icon-button" type="button" aria-label="Account" onclick="showToast('Account access is coming soon.')"><i data-lucide="user-round" width="19"></i></button>
+<button class="icon-button" type="button" aria-label="Wishlist" onclick="showToast('Your wishlist is waiting.')"><i data-lucide="heart" width="19"></i></button>
+<button class="icon-button relative" type="button" aria-label="Shopping cart" onclick="showToast('Your bag contains ' + cartCount + ' item' + (cartCount === 1 ? '' : 's') + '.')"><i data-lucide="shopping-bag" width="19"></i><span id="cart-count" class="absolute -top-0.5 -right-0.5 bg-[#b28a5a] text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center">0</span></button>
+</div>
+<div class="mobile-toggle flex items-center gap-1"><button class="icon-button relative" type="button" aria-label="Shopping cart" onclick="showToast('Your bag contains ' + cartCount + ' item' + (cartCount === 1 ? '' : 's') + '.')"><i data-lucide="shopping-bag" width="19"></i><span id="mobile-cart-count" class="absolute -top-0.5 -right-0.5 bg-[#b28a5a] text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center">0</span></button>
+<button id="menu-button" class="icon-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu"><i data-lucide="menu" width="22"></i></button>
+</div>
+</div>
+<nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+<div class="py-5 flex flex-col gap-4"><a href="#new" data-template-id="mobile-nav-new" class="canva-link eyebrow">New In</a>
+<a href="#women" data-template-id="mobile-nav-women" class="canva-link eyebrow">Women</a>
+<a href="#men" data-template-id="mobile-nav-men" class="canva-link eyebrow">Men</a>
+<a href="#accessories" data-template-id="mobile-nav-accessories" class="canva-link eyebrow">Accessories</a>
+<a href="#sale" data-template-id="mobile-nav-sale" class="canva-link eyebrow">Sale</a>
+</div>
+</nav>
+</div>
+</header>
+<main id="top">
+<section data-template-id="hero-section" class="canva-section">
+<div class="grid md:grid-cols-2 min-h-[640px]">
+<div class="hero-visual relative min-h-[560px] order-1 md:order-2"><img data-template-id="hero-image" class="canva-image absolute inset-0 w-full h-full object-cover" loading="lazy">
+</div>
+<div data-template-id="hero-copy-panel" class="canva-panel hero-copy order-2 md:order-1 bg-[#e8ddd1] flex items-center">
+<div class="max-w-[520px] mx-auto">
+<p data-template-id="hero-kicker" class="canva-text eyebrow mb-6"></p>
+<h1 data-template-id="hero-title" class="canva-text serif text-[58px] leading-[1.02] tracking-[-.035em] mb-6"></h1>
+<p data-template-id="hero-description" class="canva-text text-[15px] leading-7 max-w-md mb-8"></p>
+<div class="flex flex-wrap gap-3"><a href="#women" data-template-id="hero-women-button" class="canva-button button button-dark"></a>
+<a href="#men" data-template-id="hero-men-button" class="canva-button button button-light"></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="women" data-template-id="categories-section" class="canva-section section-space">
+<div class="site-width">
+<div class="flex justify-between items-end mb-8">
+<div>
+<p data-template-id="categories-kicker" class="canva-text eyebrow mb-3"></p>
+<h2 data-template-id="categories-title" class="canva-text serif text-[38px] tracking-[-.03em]"></h2>
+</div><a href="#new" data-template-id="categories-link" class="canva-link hidden md:block text-[11px] uppercase tracking-[.14em] font-semibold border-b border-black pb-1"></a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-5"><a href="#new" data-template-id="category-dresses" class="canva-card category-card group">
+<div class="image-frame aspect-[3/4]">
+<img data-template-id="category-dresses-image" class="canva-image" loading="lazy">
+</div><p data-template-id="category-dresses-label" class="canva-text serif text-[22px] mt-3"></p></a>
+<a href="#new" data-template-id="category-tops" class="canva-card category-card group">
+<div class="image-frame aspect-[3/4]">
+<img data-template-id="category-tops-image" class="canva-image" loading="lazy">
+</div><p data-template-id="category-tops-label" class="canva-text serif text-[22px] mt-3"></p></a>
+<a href="#accessories" data-template-id="category-shoes" class="canva-card category-card group">
+<div class="image-frame aspect-[3/4]">
+<img data-template-id="category-shoes-image" class="canva-image" loading="lazy">
+</div><p data-template-id="category-shoes-label" class="canva-text serif text-[22px] mt-3"></p></a>
+<a href="#accessories" data-template-id="category-bags" class="canva-card category-card group">
+<div class="image-frame aspect-[3/4]">
+<img data-template-id="category-bags-image" class="canva-image" loading="lazy">
+</div><p data-template-id="category-bags-label" class="canva-text serif text-[22px] mt-3"></p></a>
+</div>
+</div>
+</section>
+<section id="new" data-template-id="new-arrivals-section" class="canva-section section-space border-t border-[#dcd7d0]">
+<div class="site-width">
+<div class="text-center mb-10">
+<p data-template-id="new-arrivals-kicker" class="canva-text eyebrow mb-3"></p>
+<h2 data-template-id="new-arrivals-title" class="canva-text serif text-[40px] tracking-[-.03em]"></h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-x-3 gap-y-9 md:gap-x-5">
+<article data-template-id="new-product-1" class="canva-card product-card">
+<div class="product-image image-frame relative aspect-[3/4]"><img data-template-id="new-product-1-image" class="canva-image" loading="lazy">
+<span data-template-id="new-product-1-badge" class="canva-tag absolute top-3 left-3 bg-[#faf8f5] px-2 py-1 text-[9px] uppercase tracking-[.13em]"></span>
+<button class="icon-button absolute top-1 right-1 bg-[#faf8f5]/90" type="button" aria-label="Add Studio Trench Coat to wishlist" onclick="toggleWish(this)"><i data-lucide="heart" width="18"></i></button>
+</div>
+<div class="pt-3">
+<h3 data-template-id="new-product-1-name" class="canva-text text-[13px] font-medium"></h3>
+<p data-template-id="new-product-1-price" class="canva-text text-[13px] mt-1"></p>
+</div>
+</article>
+<article data-template-id="new-product-2" class="canva-card product-card">
+<div class="product-image image-frame relative aspect-[3/4]"><img data-template-id="new-product-2-image" class="canva-image" loading="lazy">
+<span data-template-id="new-product-2-badge" class="canva-tag absolute top-3 left-3 bg-[#faf8f5] px-2 py-1 text-[9px] uppercase tracking-[.13em]"></span>
+<button class="icon-button absolute top-1 right-1 bg-[#faf8f5]/90" type="button" aria-label="Add Tailored Blazer to wishlist" onclick="toggleWish(this)"><i data-lucide="heart" width="18"></i></button>
+</div>
+<div class="pt-3">
+<h3 data-template-id="new-product-2-name" class="canva-text text-[13px] font-medium"></h3>
+<p data-template-id="new-product-2-price" class="canva-text text-[13px] mt-1"></p>
+</div>
+</article>
+<article data-template-id="new-product-3" class="canva-card product-card">
+<div class="product-image image-frame relative aspect-[3/4]"><img data-template-id="new-product-3-image" class="canva-image" loading="lazy">
+<span data-template-id="new-product-3-badge" class="canva-tag absolute top-3 left-3 bg-[#faf8f5] px-2 py-1 text-[9px] uppercase tracking-[.13em]"></span>
+<button class="icon-button absolute top-1 right-1 bg-[#faf8f5]/90" type="button" aria-label="Add Draped Day Dress to wishlist" onclick="toggleWish(this)"><i data-lucide="heart" width="18"></i></button>
+</div>
+<div class="pt-3">
+<h3 data-template-id="new-product-3-name" class="canva-text text-[13px] font-medium"></h3>
+<p data-template-id="new-product-3-price" class="canva-text text-[13px] mt-1"></p>
+</div>
+</article>
+<article data-template-id="new-product-4" class="canva-card product-card">
+<div class="product-image image-frame relative aspect-[3/4]"><img data-template-id="new-product-4-image" class="canva-image" loading="lazy">
+<span data-template-id="new-product-4-badge" class="canva-tag absolute top-3 left-3 bg-[#faf8f5] px-2 py-1 text-[9px] uppercase tracking-[.13em]"></span>
+<button class="icon-button absolute top-1 right-1 bg-[#faf8f5]/90" type="button" aria-label="Add Wide Leg Denim to wishlist" onclick="toggleWish(this)"><i data-lucide="heart" width="18"></i></button>
+</div>
+<div class="pt-3">
+<h3 data-template-id="new-product-4-name" class="canva-text text-[13px] font-medium"></h3>
+<p data-template-id="new-product-4-price" class="canva-text text-[13px] mt-1"></p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section id="sale" data-template-id="sale-promo-section" class="canva-section section-space">
+<div class="site-width">
+<div class="grid md:grid-cols-2">
+<div class="image-frame min-h-[430px]">
+<img data-template-id="sale-promo-image" class="canva-image" loading="lazy">
+</div>
+<div data-template-id="sale-promo-copy" class="canva-panel promo-copy bg-[#b28a5a] text-white flex items-center">
+<div class="max-w-md">
+<p data-template-id="sale-promo-kicker" class="canva-text eyebrow mb-5"></p>
+<h2 data-template-id="sale-promo-title" class="canva-text serif text-[45px] leading-[1.08] tracking-[-.035em] mb-6"></h2>
+<p data-template-id="sale-promo-description" class="canva-text text-[15px] leading-7 mb-8"></p><a href="#new" data-template-id="sale-promo-button" class="canva-button button border-white text-white hover:bg-white hover:text-black"></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="men" data-template-id="best-sellers-section" class="canva-section section-space border-t border-[#dcd7d0]">
+<div class="site-width">
+<div class="flex justify-between items-end mb-10">
+<div>
+<p data-template-id="best-kicker" class="canva-text eyebrow mb-3"></p>
+<h2 data-template-id="best-title" class="canva-text serif text-[40px] tracking-[-.03em]"></h2>
+</div><a href="#top" data-template-id="best-link" class="canva-link hidden md:block text-[11px] uppercase tracking-[.14em] font-semibold border-b border-black pb-1"></a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-x-3 gap-y-9 md:gap-x-5">
+<article data-template-id="best-product-1" class="canva-card product-card">
+<div class="product-image image-frame relative aspect-[3/4]">
+<img data-template-id="best-product-1-image" class="canva-image" loading="lazy"><button class="quick-add button button-dark absolute bottom-3 left-3 right-3 opacity-0 translate-y-2 text-[10px]" type="button" onclick="addCart('Merino Crew')"><span data-template-id="best-product-1-quick" class="canva-text"></span></button>
+</div>
+<div class="pt-3">
+<h3 data-template-id="best-product-1-name" class="canva-text text-[13px] font-medium"></h3>
+<p data-template-id="best-product-1-price" class="canva-text text-[13px] mt-1"></p>
+<div class="star-row mt-2" aria-label="5 out of 5 stars"> ★★★★★ </div>
+</div>
+</article>
+<article data-template-id="best-product-2" class="canva-card product-card">
+<div class="product-image image-frame relative aspect-[3/4]">
+<img data-template-id="best-product-2-image" class="canva-image" loading="lazy"><button class="quick-add button button-dark absolute bottom-3 left-3 right-3 opacity-0 translate-y-2 text-[10px]" type="button" onclick="addCart('Bias Midi Skirt')"><span data-template-id="best-product-2-quick" class="canva-text"></span></button>
+</div>
+<div class="pt-3">
+<h3 data-template-id="best-product-2-name" class="canva-text text-[13px] font-medium"></h3>
+<p data-template-id="best-product-2-price" class="canva-text text-[13px] mt-1"></p>
+<div class="star-row mt-2" aria-label="5 out of 5 stars"> ★★★★★ </div>
+</div>
+</article>
+<article data-template-id="best-product-3" class="canva-card product-card">
+<div class="product-image image-frame relative aspect-[3/4]">
+<img data-template-id="best-product-3-image" class="canva-image" loading="lazy"><button class="quick-add button button-dark absolute bottom-3 left-3 right-3 opacity-0 translate-y-2 text-[10px]" type="button" onclick="addCart('Soft Structure Jacket')"><span data-template-id="best-product-3-quick" class="canva-text"></span></button>
+</div>
+<div class="pt-3">
+<h3 data-template-id="best-product-3-name" class="canva-text text-[13px] font-medium"></h3>
+<p data-template-id="best-product-3-price" class="canva-text text-[13px] mt-1"></p>
+<div class="star-row mt-2" aria-label="5 out of 5 stars"> ★★★★★ </div>
+</div>
+</article>
+<article data-template-id="best-product-4" class="canva-card product-card">
+<div class="product-image image-frame relative aspect-[3/4]">
+<img data-template-id="best-product-4-image" class="canva-image" loading="lazy"><button class="quick-add button button-dark absolute bottom-3 left-3 right-3 opacity-0 translate-y-2 text-[10px]" type="button" onclick="addCart('Essential Cotton Shirt')"><span data-template-id="best-product-4-quick" class="canva-text"></span></button>
+</div>
+<div class="pt-3">
+<h3 data-template-id="best-product-4-name" class="canva-text text-[13px] font-medium"></h3>
+<p data-template-id="best-product-4-price" class="canva-text text-[13px] mt-1"></p>
+<div class="star-row mt-2" aria-label="5 out of 5 stars"> ★★★★★ </div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section data-template-id="brand-story-section" class="canva-section section-space">
+<div class="site-width max-w-5xl text-center">
+<p data-template-id="story-kicker" class="canva-text eyebrow mb-5"></p>
+<h2 data-template-id="story-title" class="canva-text serif text-[43px] tracking-[-.03em] mb-6"></h2>
+<p data-template-id="story-copy" class="canva-text max-w-2xl mx-auto text-[16px] leading-8 mb-10"></p>
+<div class="grid md:grid-cols-[1fr_230px_1fr] items-center gap-6">
+<div class="hidden md:block border-t border-[#dcd7d0]"></div><img data-template-id="story-image" class="canva-image w-[170px] h-[170px] object-cover rounded-full mx-auto" loading="lazy">
+<div class="hidden md:block border-t border-[#dcd7d0]"></div>
+</div>
+<p data-template-id="story-signature" class="canva-text signature mt-6"></p><a href="#footer" data-template-id="story-link" class="canva-link inline-block mt-6 text-[11px] uppercase tracking-[.15em] font-semibold border-b border-black pb-1"></a>
+</div>
+</section>
+<section data-template-id="trust-section" class="canva-section border-y border-[#dcd7d0]">
+<div class="site-width py-9 grid grid-cols-2 md:grid-cols-4 gap-8">
+<div data-template-id="trust-shipping" class="canva-card text-center">
+<i data-lucide="truck" class="mx-auto mb-3" width="23"></i>
+<p data-template-id="trust-shipping-text" class="canva-text text-[11px] uppercase tracking-[.13em] font-semibold"></p>
+</div>
+<div data-template-id="trust-returns" class="canva-card text-center">
+<i data-lucide="rotate-ccw" class="mx-auto mb-3" width="23"></i>
+<p data-template-id="trust-returns-text" class="canva-text text-[11px] uppercase tracking-[.13em] font-semibold"></p>
+</div>
+<div data-template-id="trust-payment" class="canva-card text-center">
+<i data-lucide="shield-check" class="mx-auto mb-3" width="23"></i>
+<p data-template-id="trust-payment-text" class="canva-text text-[11px] uppercase tracking-[.13em] font-semibold"></p>
+</div>
+<div data-template-id="trust-support" class="canva-card text-center">
+<i data-lucide="headphones" class="mx-auto mb-3" width="23"></i>
+<p data-template-id="trust-support-text" class="canva-text text-[11px] uppercase tracking-[.13em] font-semibold"></p>
+</div>
+</div>
+</section>
+<section id="accessories" data-template-id="instagram-section" class="canva-section section-space">
+<div class="site-width">
+<div class="text-center mb-9">
+<p data-template-id="instagram-kicker" class="canva-text eyebrow mb-3"></p>
+<h2 data-template-id="instagram-title" class="canva-text serif text-[38px]"></h2>
+</div>
+<div class="grid grid-cols-3 md:grid-cols-6 gap-2 md:gap-3"><a href="#top" class="image-frame aspect-square"><img data-template-id="instagram-image-1" class="canva-image" loading="lazy"></a>
+<a href="#top" class="image-frame aspect-square"><img data-template-id="instagram-image-2" class="canva-image" loading="lazy"></a>
+<a href="#top" class="image-frame aspect-square"><img data-template-id="instagram-image-3" class="canva-image" loading="lazy"></a>
+<a href="#top" class="image-frame aspect-square"><img data-template-id="instagram-image-4" class="canva-image" loading="lazy"></a>
+<a href="#top" class="image-frame aspect-square"><img data-template-id="instagram-image-5" class="canva-image" loading="lazy"></a>
+<a href="#top" class="image-frame aspect-square"><img data-template-id="instagram-image-6" class="canva-image" loading="lazy"></a>
+</div>
+</div>
+</section>
+<section data-template-id="reviews-section" class="canva-section section-space bg-[#eee8e1]">
+<div class="site-width">
+<div class="text-center mb-10">
+<p data-template-id="reviews-kicker" class="canva-text eyebrow mb-3"></p>
+<h2 data-template-id="reviews-title" class="canva-text serif text-[40px]"></h2>
+</div>
+<div class="grid md:grid-cols-3 gap-4 md:gap-6">
+<article data-template-id="review-1" class="canva-card bg-[#faf8f5] p-7 md:p-9">
+<div class="star-row mb-5"> ★★★★★ </div>
+<blockquote data-template-id="review-1-quote" class="canva-text serif text-[21px] leading-8"></blockquote>
+<p data-template-id="review-1-name" class="canva-text mt-7 text-[11px] uppercase tracking-[.14em] font-semibold"></p>
+</article>
+<article data-template-id="review-2" class="canva-card bg-[#faf8f5] p-7 md:p-9">
+<div class="star-row mb-5"> ★★★★★ </div>
+<blockquote data-template-id="review-2-quote" class="canva-text serif text-[21px] leading-8"></blockquote>
+<p data-template-id="review-2-name" class="canva-text mt-7 text-[11px] uppercase tracking-[.14em] font-semibold"></p>
+</article>
+<article data-template-id="review-3" class="canva-card bg-[#faf8f5] p-7 md:p-9">
+<div class="star-row mb-5"> ★★★★★ </div>
+<blockquote data-template-id="review-3-quote" class="canva-text serif text-[21px] leading-8"></blockquote>
+<p data-template-id="review-3-name" class="canva-text mt-7 text-[11px] uppercase tracking-[.14em] font-semibold"></p>
+</article>
+</div>
+</div>
+</section>
+<section data-template-id="newsletter-section" class="canva-section bg-[#d6b69a]">
+<div class="site-width py-16 md:py-20 text-center">
+<p data-template-id="newsletter-kicker" class="canva-text eyebrow mb-4"></p>
+<h2 data-template-id="newsletter-title" class="canva-text serif text-[41px] tracking-[-.03em] mb-4"></h2>
+<p data-template-id="newsletter-copy" class="canva-text text-[14px] mb-7"></p>
+<form id="newsletter-form" class="max-w-xl mx-auto flex flex-col sm:flex-row gap-2" novalidate><label for="newsletter-email" data-template-id="newsletter-label" class="canva-text sr-only"></label>
+<input id="newsletter-email" type="email" required data-template-id="newsletter-input" class="canva-input flex-1 h-12 px-4 bg-[#faf8f5] border border-[#111111] text-[13px]" aria-describedby="newsletter-help">
+<button data-template-id="newsletter-button" class="canva-button button button-dark" type="submit"></button>
+</form>
+<p id="newsletter-help" data-template-id="newsletter-help-text" class="canva-text text-[11px] leading-5 mt-4"></p>
+<p id="newsletter-status" class="text-[12px] mt-3 font-semibold" aria-live="polite"></p>
+</div>
+</section>
+</main>
+<footer id="footer" data-template-id="footer-section" class="canva-footer bg-[#111111] text-[#faf8f5]">
+<div class="site-width pt-16 pb-8">
+<div class="footer-grid grid grid-cols-2 md:grid-cols-5 gap-10">
+<div class="md:col-span-1">
+<p data-template-id="footer-logo" class="canva-text serif text-[22px] tracking-[.08em] mb-4"></p>
+<p data-template-id="footer-tagline" class="canva-text text-[13px] leading-6 text-[#d7d0c8]"></p>
+</div>
+<nav aria-label="Shop footer links">
+<h2 data-template-id="footer-shop-title" class="canva-text text-[11px] uppercase tracking-[.15em] font-semibold mb-4"></h2>
+<div class="flex flex-col gap-3">
+<a href="#new" data-template-id="footer-shop-1" class="canva-link text-[13px] text-[#d7d0c8]"></a><a href="#women" data-template-id="footer-shop-2" class="canva-link text-[13px] text-[#d7d0c8]"></a><a href="#men" data-template-id="footer-shop-3" class="canva-link text-[13px] text-[#d7d0c8]"></a>
+</div>
+</nav>
+<nav aria-label="Help footer links">
+<h2 data-template-id="footer-help-title" class="canva-text text-[11px] uppercase tracking-[.15em] font-semibold mb-4"></h2>
+<div class="flex flex-col gap-3">
+<a href="#top" data-template-id="footer-help-1" class="canva-link text-[13px] text-[#d7d0c8]"></a><a href="#top" data-template-id="footer-help-2" class="canva-link text-[13px] text-[#d7d0c8]"></a><a href="#top" data-template-id="footer-help-3" class="canva-link text-[13px] text-[#d7d0c8]"></a>
+</div>
+</nav>
+<nav aria-label="About footer links">
+<h2 data-template-id="footer-about-title" class="canva-text text-[11px] uppercase tracking-[.15em] font-semibold mb-4"></h2>
+<div class="flex flex-col gap-3">
+<a href="#top" data-template-id="footer-about-1" class="canva-link text-[13px] text-[#d7d0c8]"></a><a href="#top" data-template-id="footer-about-2" class="canva-link text-[13px] text-[#d7d0c8]"></a><a href="#top" data-template-id="footer-about-3" class="canva-link text-[13px] text-[#d7d0c8]"></a>
+</div>
+</nav>
+<div>
+<h2 data-template-id="footer-contact-title" class="canva-text text-[11px] uppercase tracking-[.15em] font-semibold mb-4"></h2>
+<p data-template-id="footer-contact-email" class="canva-text text-[13px] text-[#d7d0c8] mb-4"></p>
+<div class="flex gap-3">
+<button class="icon-button text-[#faf8f5]" type="button" aria-label="Instagram" onclick="showToast('Follow Pandora Fashi on Instagram.')"><i data-lucide="instagram" width="18"></i></button><button class="icon-button text-[#faf8f5]" type="button" aria-label="Pinterest" onclick="showToast('Follow Pandora Fashi on Pinterest.')"><i data-lucide="circle-dot" width="18"></i></button><button class="icon-button text-[#faf8f5]" type="button" aria-label="Facebook" onclick="showToast('Follow Pandora Fashi on Facebook.')"><i data-lucide="facebook" width="18"></i></button>
+</div>
+</div>
+</div>
+<div class="border-t border-[#45413e] mt-14 pt-6 flex flex-col md:flex-row gap-4 justify-between items-center">
+<p data-template-id="footer-copyright" class="canva-text text-[11px] text-[#aaa39c]"></p>
+<div class="flex items-center gap-2 text-[#d7d0c8]" aria-label="Accepted payments">
+<i data-lucide="credit-card" width="22"></i><i data-lucide="wallet-cards" width="22"></i><i data-lucide="badge-dollar-sign" width="22"></i>
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>
+<script>
+    let cartCount = 0;
+    let toastTimer;
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 3000);
+    }
+
+    function addCart(product) {
+      cartCount += 1;
+      document.getElementById('cart-count').textContent = cartCount;
+      document.getElementById('mobile-cart-count').textContent = cartCount;
+      showToast(product + ' added to your bag.');
+    }
+
+    function toggleWish(button) {
+      const active = button.classList.toggle('text-[#b28a5a]');
+      button.setAttribute('aria-pressed', String(active));
+      showToast(active ? 'Saved to your wishlist.' : 'Removed from your wishlist.');
+    }
+
+    document.getElementById('menu-button').addEventListener('click', function() {
+      const menu = document.getElementById('mobile-menu');
+      const open = menu.classList.toggle('open');
+      this.setAttribute('aria-expanded', String(open));
+      this.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    });
+
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.remove('open');
+        document.getElementById('menu-button').setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.getElementById('newsletter-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const email = document.getElementById('newsletter-email');
+      const status = document.getElementById('newsletter-status');
+      if (!email.validity.valid) {
+        status.textContent = 'Please enter a valid email address.';
+        status.className = 'text-[12px] mt-3 font-semibold text-[#7d2525]';
+        email.focus();
+        return;
+      }
+      status.textContent = 'Thank you — your welcome offer is on its way.';
+      status.className = 'text-[12px] mt-3 font-semibold text-[#111111]';
+      email.value = '';
+    });
+
+    lucide.createIcons();
+  </script>

@@ -1,0 +1,924 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "announcement-bar": {
+  "text": "Free shipping on orders over $75 | New arrivals every week",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "apply-filters": {
+  "text": "Apply filters",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "brand-logo": {
+  "text": "PANDORA FASHI",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "breadcrumb": {
+  "text": "Home / Women",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "cat-all": {
+  "text": "All Women",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "cat-bags": {
+  "text": "Bags",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "cat-dresses": {
+  "text": "Dresses",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "cat-new": {
+  "text": "New In",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "cat-sale": {
+  "text": "Sale",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "cat-shoes": {
+  "text": "Shoes",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "cat-tops": {
+  "text": "Tops",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "clear-filters": {
+  "text": "Clear all",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "collection-hero": {
+  "colors": {
+   "E": "#6f625d"
+  }
+ },
+ "collection-intro": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "collection-navigation": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "collection-toolbar": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "copyright": {
+  "text": "© 2026 Pandora Fashi. All rights reserved.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#4b4641"
+  }
+ },
+ "filter-availability-title": {
+  "text": "Availability",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "filter-category-title": {
+  "text": "Category",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "filter-colour-title": {
+  "text": "Colour",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "filter-heading": {
+  "text": "Refine",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "filter-price-title": {
+  "text": "Price",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "filter-sidebar": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "filter-size-title": {
+  "text": "Size",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "filter-toggle": {
+  "text": "FILTER",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-about-1": {
+  "text": "Our Story",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-about-2": {
+  "text": "Journal",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-about-3": {
+  "text": "Careers",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-about-title": {
+  "text": "About",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-contact-1": {
+  "text": "hello@pandorafashi.example",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-contact-2": {
+  "text": "Mon–Fri, 9am–5pm",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-contact-title": {
+  "text": "Contact",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-description": {
+  "text": "Modern essentials, considered slowly and worn often.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#4b4641"
+  }
+ },
+ "footer-help-1": {
+  "text": "Shipping & Returns",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-help-2": {
+  "text": "Size Guide",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-help-3": {
+  "text": "Contact Us",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-help-title": {
+  "text": "Help",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-logo": {
+  "text": "PANDORA FASHI",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-shop-1": {
+  "text": "New In",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-shop-2": {
+  "text": "Women",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-shop-3": {
+  "text": "Accessories",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "footer-shop-title": {
+  "text": "Shop",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "hero-copy": {
+  "text": "Considered contemporary essentials designed to move with you, season after season.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "hero-heading": {
+  "text": "Women’s Collection",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "hero-image": {},
+ "intro-copy": {
+  "text": "A study in modern proportion, tactile fabric, and pieces that make getting dressed feel instinctive.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#57524d"
+  }
+ },
+ "intro-heading": {
+  "text": "The Women’s Edit",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "intro-kicker": {
+  "text": "The collection",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#b97978"
+  }
+ },
+ "load-more": {
+  "text": "LOAD MORE",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "load-section": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "nav-accessories": {
+  "text": "Accessories",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "nav-men": {
+  "text": "Men",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "nav-new": {
+  "text": "New In",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "nav-sale": {
+  "text": "Sale",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "nav-women": {
+  "text": "Women",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "newsletter-copy": {
+  "text": "Sign up for new arrivals, private edits and considered inspiration.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d6d0cb"
+  }
+ },
+ "newsletter-heading": {
+  "text": "Get 10% off your first order",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "newsletter-section": {
+  "colors": {
+   "E": "#111111"
+  }
+ },
+ "p1-badge": {
+  "text": "New",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p1-hover": {},
+ "p1-image": {},
+ "p1-name": {
+  "text": "Silk Column Dress",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p1-price": {
+  "text": "$168",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p1-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p10-hover": {},
+ "p10-image": {},
+ "p10-name": {
+  "text": "Utility Jumpsuit",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p10-price": {
+  "text": "$185",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p10-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p11-badge": {
+  "text": "Sale",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#b97978",
+   "F": "#ffffff"
+  }
+ },
+ "p11-compare": {
+  "text": "$105",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#777777"
+  }
+ },
+ "p11-hover": {},
+ "p11-image": {},
+ "p11-name": {
+  "text": "Gathered Blouse",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p11-price": {
+  "text": "$78",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#9b4e4e"
+  }
+ },
+ "p11-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p12-hover": {},
+ "p12-image": {},
+ "p12-name": {
+  "text": "Relaxed Denim",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p12-price": {
+  "text": "$125",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p12-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p2-badge": {
+  "text": "New",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p2-hover": {},
+ "p2-image": {},
+ "p2-name": {
+  "text": "Sculpted Blazer",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p2-price": {
+  "text": "$220",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p2-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p3-hover": {},
+ "p3-image": {},
+ "p3-name": {
+  "text": "Second Skin Top",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p3-price": {
+  "text": "$78",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p3-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p4-badge": {
+  "text": "Sale",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#b97978",
+   "F": "#ffffff"
+  }
+ },
+ "p4-compare": {
+  "text": "$155",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#777777"
+  }
+ },
+ "p4-hover": {},
+ "p4-image": {},
+ "p4-name": {
+  "text": "Tailored Wide Leg Trouser",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p4-price": {
+  "text": "$118",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#9b4e4e"
+  }
+ },
+ "p4-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p5-badge": {
+  "text": "New",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p5-hover": {},
+ "p5-image": {},
+ "p5-name": {
+  "text": "Longline Coat",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p5-price": {
+  "text": "$310",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p5-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p6-hover": {},
+ "p6-image": {},
+ "p6-name": {
+  "text": "Bias Midi Skirt",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p6-price": {
+  "text": "$132",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p6-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p7-hover": {},
+ "p7-image": {},
+ "p7-name": {
+  "text": "Soft Structure Knit",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p7-price": {
+  "text": "$110",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p7-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p8-badge": {
+  "text": "New",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p8-hover": {},
+ "p8-image": {},
+ "p8-name": {
+  "text": "Pointed Heel",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p8-price": {
+  "text": "$146",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p8-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "p9-hover": {},
+ "p9-image": {},
+ "p9-name": {
+  "text": "Atelier Shoulder Bag",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p9-price": {
+  "text": "$190",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "p9-quick": {
+  "text": "Quick Add",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#111111",
+   "F": "#ffffff"
+  }
+ },
+ "payment-icons": {
+  "text": "VISA  ·  MC  ·  AMEX  ·  PAYPAL",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#4b4641"
+  }
+ },
+ "privacy-copy": {
+  "text": "By subscribing, you agree to receive Pandora Fashi news. You can unsubscribe at any time.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#d6d0cb"
+  }
+ },
+ "product-count": {
+  "text": "12 pieces",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "promo-copy": {
+  "text": "Effortless pieces for the places you are going — and the ones you discover along the way.",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "promo-heading": {
+  "text": "Made for every moment",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "promo-image": {},
+ "promo-link": {
+  "text": "SHOP THE EDIT",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "promo-tile": {
+  "colors": {
+   "E": "#b97978"
+  }
+ },
+ "r1-image": {},
+ "r1-name": {
+  "text": "Mini Handle Bag",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "r1-price": {
+  "text": "$95",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "r2-image": {},
+ "r2-name": {
+  "text": "Orbital Earrings",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "r2-price": {
+  "text": "$42",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "r3-image": {},
+ "r3-name": {
+  "text": "Silk Square Scarf",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "r3-price": {
+  "text": "$55",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "r4-image": {},
+ "r4-name": {
+  "text": "Oval Frame Sunglasses",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "r4-price": {
+  "text": "$89",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recent-heading": {
+  "text": "Recently Viewed",
+  "img": "YAFdJhem5V8",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "recent-section": {
+  "colors": {
+   "E": "#f1ede8"
+  }
+ },
+ "site-footer": {
+  "colors": {
+   "E": "#eee9e3"
+  }
+ },
+ "site-header": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "sort-label": {
+  "text": "Sort by",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "subscribe-button": {
+  "text": "SUBSCRIBE",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "E": "#ffffff",
+   "F": "#111111"
+  }
+ },
+ "trust-payment": {
+  "text": "Secure Payment",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "trust-returns": {
+  "text": "Easy Returns",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "trust-shipping": {
+  "text": "Free Shipping",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ },
+ "trust-strip": {
+  "colors": {
+   "E": "#faf8f5"
+  }
+ },
+ "trust-support": {
+  "text": "24/7 Support",
+  "img": "YAFdJvSyp_k",
+  "colors": {
+   "F": "#111111"
+  }
+ }
+}
