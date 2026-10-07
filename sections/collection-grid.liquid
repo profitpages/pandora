@@ -1,4 +1,4 @@
-{%- comment -%} Shop by category — collection tiles (Canva: 3 × 2 grid, 5:6 photos, serif names, "Explore collection →"). {%- endcomment -%}
+{%- comment -%} Shop by category — collection tiles (Canva: 4 across, 3:4 photos, serif names below). {%- endcomment -%}
 {{ 'section-core.css' | asset_url | stylesheet_tag }}
 {%- liquid
   assign s = section.settings
@@ -8,6 +8,8 @@
       assign r = 1
     when 'portrait'
       assign r = 0.8
+    when 'tall'
+      assign r = 0.75
     when 'landscape'
       assign r = 1.25
     else
@@ -22,7 +24,7 @@
         {%- assign b = block.settings -%}
         {%- assign i = forloop.index0 | modulo: 6 -%}
         <li {{ block.shopify_attributes }}>
-          {%- render 'collection-tile', collection: b.collection, image: b.image, title: b.title, url: b.link, link_label: s.tile_link_label, art: arts[i], show_count: s.show_count, ratio: r, sizes: '(min-width: 990px) 31vw, 47vw' -%}
+          {%- render 'collection-tile', label: s.label_position, collection: b.collection, image: b.image, title: b.title, url: b.link, link_label: s.tile_link_label, art: arts[i], show_count: s.show_count, ratio: r, sizes: '(min-width: 990px) 31vw, 47vw' -%}
         </li>
       {%- endfor -%}
     </ul>
@@ -45,7 +47,7 @@
       "type": "text",
       "id": "heading",
       "label": "Heading",
-      "default": "Shop by room"
+      "default": "Shop by category"
     },
     {
       "type": "richtext",
@@ -80,6 +82,22 @@
       "label": "Heading link"
     },
     {
+      "type": "select",
+      "id": "label_position",
+      "label": "Name position",
+      "options": [
+        {
+          "value": "below",
+          "label": "Below the photo (Pandora)"
+        },
+        {
+          "value": "overlay",
+          "label": "On the photo"
+        }
+      ],
+      "default": "below"
+    },
+    {
       "type": "text",
       "id": "tile_link_label",
       "label": "Tile link label",
@@ -90,6 +108,10 @@
       "id": "ratio",
       "label": "Tile shape",
       "options": [
+        {
+          "value": "tall",
+          "label": "Portrait 3:4"
+        },
         {
           "value": "jewel",
           "label": "Portrait 5:6"
@@ -107,7 +129,7 @@
           "label": "Landscape"
         }
       ],
-      "default": "jewel"
+      "default": "tall"
     },
     {
       "type": "range",
@@ -184,37 +206,37 @@
         {
           "type": "collection",
           "settings": {
-            "title": "Sofas"
+            "title": "Dresses"
           }
         },
         {
           "type": "collection",
           "settings": {
-            "title": "Lounge chairs"
+            "title": "Tops"
           }
         },
         {
           "type": "collection",
           "settings": {
-            "title": "Tables"
+            "title": "Knitwear"
           }
         },
         {
           "type": "collection",
           "settings": {
-            "title": "Lighting"
+            "title": "Outerwear"
           }
         },
         {
           "type": "collection",
           "settings": {
-            "title": "Rugs"
+            "title": "Shoes"
           }
         },
         {
           "type": "collection",
           "settings": {
-            "title": "Decor"
+            "title": "Accessories"
           }
         }
       ]

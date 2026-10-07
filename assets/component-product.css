@@ -187,3 +187,27 @@ media-gallery:not(:has(.gallery__thumbs)) { grid-template-columns: minmax(0, 1fr
   .buy__note { max-width: 150px; }
   .sticky-buy { bottom: 0; width: 100%; border-width: 1px 0 0; }
 }
+
+/* sticky bar: desktop off (must come after the base rule) */
+@media (min-width: 990px) { .sticky-buy { display: none; } }
+@media (max-width: 989px) {
+  .pdp__grid { grid-template-columns: minmax(0, 1fr); }
+  .pdp__info { min-width: 0; }
+  media-gallery, .gallery__stage, .gallery__thumbs { min-width: 0; }
+}
+.pdp__info { grid-template-columns: minmax(0, 1fr); min-width: 0; }
+@media (max-width: 749px) {
+  .buy__row { gap: 8px; }
+  .buy__row .qty { flex: 0 0 112px; }
+  .buy__add { min-width: 0; padding-inline: 12px; }
+}
+@media (max-width: 420px) {
+  .buy__row { flex-wrap: wrap; }
+  .buy__row .qty { flex: 1 1 auto; }
+  .buy__add { flex: 1 0 100%; order: 3; }
+}
+
+/* Pandora: Canva product-page details — uppercase accordion labels with a hairline between rows */
+.pdp__info .acc__q { padding: 20px 0; font: 600 .69rem/1.3 var(--font-body); letter-spacing: .14em; text-transform: uppercase; }
+.pdp__top .kicker { color: var(--muted); }
+.buy .buy__add { font-size: .69rem; letter-spacing: .18em; }

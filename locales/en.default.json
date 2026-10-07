@@ -34,8 +34,8 @@
   },
   "products": {
     "add_title": "Add {{ title }} to cart",
-    "add_to_cart": "Add to cart",
-    "added": "Added to your cart",
+    "add_to_cart": "Add to bag",
+    "added": "Added to your bag",
     "based_on": {
       "one": "Based on {{ count }} review",
       "other": "Based on {{ count }} reviews"
@@ -76,7 +76,7 @@
     "added_short": "Added ✓",
     "on_sale": "Sale",
     "low_stock_badge": "Low stock",
-    "view_in_room": "View in your room",
+    "view_in_room": "View in your space",
     "delivery_estimate": "Estimated delivery: [from] – [to]",
     "delivery_days": "Estimated delivery: {{ min }}–{{ max }} business days",
     "dim_w": "W",
@@ -128,7 +128,7 @@
     "summary": "Order summary",
     "taxes_included": "Taxes included. Shipping calculated at checkout.",
     "taxes_note": "Taxes and shipping calculated at checkout.",
-    "title": "Your cart",
+    "title": "Your bag",
     "update": "Update",
     "view_bag": "View cart",
     "gift_message": "Gift message (optional)"
@@ -171,9 +171,9 @@
     "kicker": "Find your next piece",
     "more": "Collections & articles",
     "no_results": "Nothing found for “{{ terms }}”",
-    "no_results_tip": "Check the spelling or try a broader word, like “sofa” or “lamp”.",
+    "no_results_tip": "Check the spelling or try a broader word, like “dress” or “blazer”.",
     "page": "Page",
-    "placeholder": "Search furniture, decor and lighting",
+    "placeholder": "Search dresses, tailoring, bags…",
     "popular": "Try:",
     "products": "Products",
     "results_count": {
@@ -187,9 +187,9 @@
     "modal_title": "Search {{ shop }}"
   },
   "sections": {
-    "blog_demo_1": "How to layer textures in a neutral room",
-    "blog_demo_2": "Bouclé, linen or velvet: choosing your fabric",
-    "blog_demo_3": "Five ways to make a small space feel bigger",
+    "blog_demo_1": "How to style a slip dress for every season",
+    "blog_demo_2": "The capsule wardrobe, edited",
+    "blog_demo_3": "Caring for silk and satin at home",
     "blog_placeholder": "Pick a blog in the theme editor to show your posts here.",
     "reviewed": "Reviewed",
     "reviews_hint": "Install a reviews app (Judge.me, Okendo, Shopify Product Reviews…) and add its block to this section. Shoppers won't see this message.",
@@ -354,7 +354,7 @@
     "reward_percent_short": "{{ percent }}% off",
     "reward_gift_short": "Free gift",
     "timer_default": "Your cart is reserved for {{ time }}",
-    "upsells_heading": "Complete the room",
+    "upsells_heading": "Complete the look",
     "payment_methods": "Payment methods we accept"
   }
 }

@@ -190,3 +190,6 @@ ul.pp-bundle__items { gap: 0; }
 .pp-upsell { border: 1px solid var(--border); background: var(--bg); }
 .pp-upsell__media { aspect-ratio: 4 / 4.75; }
 .pp-upsell__title { font-size: .8rem; }
+
+/* Pandora */
+.pp-rewards__label { font-size: .66rem; }

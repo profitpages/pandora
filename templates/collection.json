@@ -4,90 +4,118 @@
       "type": "collection-hero",
       "settings": {
         "layout": "overlay",
-        "kicker": "The Pandora collection",
-        "support": "Designed for everyday living.",
-        "link_label": "Shop the collection",
-        "color_scheme": "scheme-2"
+        "show_breadcrumb": true,
+        "kicker": "",
+        "support": "",
+        "link_label": "",
+        "show_count": false,
+        "color_scheme": "scheme-6"
       }
+    },
+    "intro": {
+      "type": "rich-text",
+      "settings": {
+        "alignment": "center",
+        "width": 700,
+        "card": false,
+        "color_scheme": "scheme-1",
+        "section_scheme": "scheme-1"
+      },
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {
+            "text": "The collection"
+          }
+        },
+        "heading_2": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Women’s Edit",
+            "size": "section"
+          }
+        },
+        "text_3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A study in modern proportion, tactile fabric, and pieces that make getting dressed feel instinctive.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "heading_2",
+        "text_3"
+      ]
     },
     "grid": {
       "type": "main-collection",
       "settings": {
-        "filter_layout": "drawer",
+        "filter_layout": "sidebar",
         "columns": 4,
+        "columns_mobile": "2",
         "card_style": "plain",
-        "image_ratio": "classic",
+        "image_ratio": "portrait34",
         "quick_add_position": "overlay",
         "per_page": 12,
-        "load_more": true
+        "load_more": true,
+        "show_density": false
       },
       "blocks": {
         "tab_1": {
           "type": "tab",
           "settings": {
-            "label": "All furniture"
+            "label": "All Women"
           }
         },
         "tab_2": {
           "type": "tab",
           "settings": {
-            "label": "Sofas"
+            "label": "New In"
           }
         },
         "tab_3": {
           "type": "tab",
           "settings": {
-            "label": "Lounge chairs"
+            "label": "Dresses"
           }
         },
         "tab_4": {
           "type": "tab",
           "settings": {
-            "label": "Coffee tables"
+            "label": "Tops"
           }
         },
         "tab_5": {
           "type": "tab",
           "settings": {
-            "label": "Dining tables"
+            "label": "Shoes"
           }
         },
         "tab_6": {
           "type": "tab",
           "settings": {
-            "label": "Side tables"
+            "label": "Bags"
           }
         },
         "tab_7": {
           "type": "tab",
           "settings": {
-            "label": "Storage"
+            "label": "Sale"
           }
         },
         "promo_8": {
           "type": "promo",
           "settings": {
-            "position": 1,
-            "width": "full",
-            "image_right": false,
-            "kicker": "Living, considered",
-            "heading": "The pieces that anchor a room",
-            "text": "<p>Begin with the silhouettes that make everything else feel possible.</p>",
-            "link_label": "Explore living room",
-            "color_scheme": "scheme-4"
-          }
-        },
-        "promo_9": {
-          "type": "promo",
-          "settings": {
+            "style": "overlay",
             "position": 5,
-            "width": "full",
-            "image_right": true,
-            "kicker": "Materials, with meaning",
-            "heading": "Designed to live with",
-            "text": "<p>Warm woods, tactile fabrics and enduring forms, chosen to become part of your everyday.</p>",
-            "link_label": "Discover our materials",
-            "color_scheme": "scheme-4"
+            "width": "half",
+            "kicker": "",
+            "heading": "Made for every moment",
+            "text": "<p>Effortless pieces for the places you are going — and the ones you discover along the way.</p>",
+            "link_label": "Shop the edit",
+            "link": "/collections/all?sort_by=created-descending",
+            "color_scheme": "scheme-8"
           }
         }
       },
@@ -99,87 +127,88 @@
         "tab_5",
         "tab_6",
         "tab_7",
-        "promo_8",
-        "promo_9"
+        "promo_8"
       ]
     },
-    "complete_room": {
-      "type": "featured-products",
+    "recent": {
+      "type": "recently-viewed",
       "settings": {
-        "kicker": "The finishing layer",
-        "heading": "Complete the room",
-        "heading_align": "left",
-        "link_label": "Shop decor",
-        "link_position": "header",
-        "limit": 4,
-        "columns": 4,
-        "card_style": "plain",
-        "image_ratio": "portrait",
-        "show_quick_add": false,
-        "color_scheme": "scheme-4"
+        "kicker": "",
+        "heading": "Recently Viewed",
+        "link_label": "",
+        "color_scheme": "scheme-3"
       }
-    },
-    "guidance": {
-      "type": "rich-text",
-      "settings": {
-        "alignment": "center",
-        "color_scheme": "scheme-2",
-        "section_scheme": "scheme-2"
-      },
-      "blocks": {
-        "kicker_1": {
-          "type": "kicker",
-          "settings": {
-            "text": "Our approach"
-          }
-        },
-        "heading_2": {
-          "type": "heading",
-          "settings": {
-            "heading": "A more considered way to furnish"
-          }
-        },
-        "text_3": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Start with one piece you love, then let the room grow around it. Our furniture is designed to layer easily, age beautifully and feel at home from the very first day.</p>"
-          }
-        },
-        "buttons_4": {
-          "type": "buttons",
-          "settings": {
-            "label": "Read our design philosophy",
-            "style": "link",
-            "label2": ""
-          }
-        }
-      },
-      "block_order": [
-        "kicker_1",
-        "heading_2",
-        "text_3",
-        "buttons_4"
-      ]
     },
     "newsletter": {
       "type": "newsletter",
       "settings": {
-        "color_scheme": "scheme-8",
-        "layout": "split",
-        "field_style": "line",
+        "layout": "center",
+        "field_style": "box",
         "kicker": "",
-        "heading": "Make your home a little more beautiful.",
-        "text": "<p>Join our community for new collections, interior inspiration, styling ideas, and exclusive offers.</p>",
-        "placeholder": "Your email address",
-        "button_label": "Join us"
+        "heading": "Get 10% off your first order",
+        "text": "<p>Sign up for new arrivals, private edits and considered inspiration.</p>",
+        "placeholder": "Email address",
+        "button_label": "Subscribe",
+        "consent": "By subscribing, you agree to receive Pandora Fashi news. You can unsubscribe at any time.",
+        "color_scheme": "scheme-6"
       }
+    },
+    "trust": {
+      "type": "trust-bar",
+      "settings": {
+        "show_icons": true,
+        "caps": true,
+        "full_width": true,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Free shipping",
+            "text": ""
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "title": "Easy returns",
+            "text": ""
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "icon": "shield-check",
+            "title": "Secure payment",
+            "text": ""
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "icon": "headphones",
+            "title": "24/7 support",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4"
+      ]
     }
   },
   "order": [
     "banner",
+    "intro",
     "grid",
-    "complete_room",
-    "guidance",
-    "newsletter"
+    "recent",
+    "newsletter",
+    "trust"
   ]
 }

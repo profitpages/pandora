@@ -8,9 +8,11 @@
       "type": "featured-products",
       "settings": {
         "kicker": "While you're here",
-        "heading": "Best sellers",
+        "heading": "Best Sellers",
+        "heading_align": "left",
         "link_label": "",
         "card_style": "plain",
+        "image_ratio": "portrait34",
         "limit": 4,
         "columns": 4
       }

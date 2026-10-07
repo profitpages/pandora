@@ -8,18 +8,27 @@
         "a1": {
           "type": "announcement",
           "settings": {
-            "text": "Free shipping on orders over $150  •  Easy 30-day returns  •  Designed for better living",
+            "text": "Free shipping on orders over $75",
+            "link": "",
+            "icon": "none"
+          }
+        },
+        "a2": {
+          "type": "announcement",
+          "settings": {
+            "text": "New arrivals every week",
             "link": "",
             "icon": "none"
           }
         }
       },
       "block_order": [
-        "a1"
+        "a1",
+        "a2"
       ],
       "settings": {
         "enable": true,
-        "color_scheme": "scheme-5",
+        "color_scheme": "scheme-6",
         "caps": true,
         "interval": 5
       }
@@ -28,7 +37,7 @@
       "type": "header",
       "settings": {
         "menu": "main-menu",
-        "logo_position": "center",
+        "logo_position": "left",
         "nav_style": "caps",
         "sticky": true,
         "mega_images": true,
@@ -37,8 +46,8 @@
         "show_account": true,
         "show_wishlist": true,
         "color_scheme": "scheme-1",
-        "menu_scheme": "scheme-2",
-        "sheet_note": "Free shipping on orders over $150."
+        "menu_scheme": "scheme-1",
+        "sheet_note": "Free shipping on orders over $75."
       }
     }
   },

@@ -65,7 +65,7 @@
         "step": 5,
         "unit": "px",
         "label": "Logo width",
-        "default": 150
+        "default": 170
       },
       {
         "type": "image_picker",
@@ -124,7 +124,7 @@
             "type": "color",
             "id": "background",
             "label": "Background",
-            "default": "#f5f1ea"
+            "default": "#faf8f5"
           },
           {
             "type": "color_background",
@@ -136,55 +136,55 @@
             "type": "color",
             "id": "text",
             "label": "Text",
-            "default": "#292622"
+            "default": "#111111"
           },
           {
             "type": "color",
             "id": "muted",
             "label": "Secondary text",
-            "default": "#746d65"
+            "default": "#706b66"
           },
           {
             "type": "color",
             "id": "accent",
             "label": "Secondary accent (eyebrows, New badge)",
-            "default": "#626553"
+            "default": "#8f6a40"
           },
           {
             "type": "color",
             "id": "card",
             "label": "Card surface",
-            "default": "#fbf9f4"
+            "default": "#f1ece6"
           },
           {
             "type": "color",
             "id": "border",
             "label": "Borders",
-            "default": "#d9d1c6"
+            "default": "#dcd7d0"
           },
           {
             "type": "color",
             "id": "button",
             "label": "Solid button",
-            "default": "#292622"
+            "default": "#111111"
           },
           {
             "type": "color",
             "id": "button_label",
             "label": "Solid button label",
-            "default": "#fbf9f4"
+            "default": "#faf8f5"
           },
           {
             "type": "color",
             "id": "secondary_button_label",
             "label": "Outline button",
-            "default": "#292622"
+            "default": "#111111"
           },
           {
             "type": "color",
             "id": "shadow",
             "label": "Shadow tint",
-            "default": "#3c2d1e"
+            "default": "#2b2118"
           }
         ],
         "role": {
@@ -210,15 +210,15 @@
       {
         "type": "color",
         "id": "color_action",
-        "label": "Primary action hover / checkout",
-        "default": "#5d4939",
+        "label": "Button hover (gold)",
+        "default": "#8f6a40",
         "info": "Reserved for primary actions: button hover, checkout, filled wishlist heart."
       },
       {
         "type": "color",
         "id": "color_action_label",
         "label": "Primary action label",
-        "default": "#fbf9f4"
+        "default": "#ffffff"
       },
       {
         "type": "header",
@@ -228,13 +228,13 @@
         "type": "color",
         "id": "color_accent_button",
         "label": "Background",
-        "default": "#f8f4ed"
+        "default": "#faf8f5"
       },
       {
         "type": "color",
         "id": "color_accent_button_label",
         "label": "Label",
-        "default": "#292622"
+        "default": "#111111"
       },
       {
         "type": "header",
@@ -243,20 +243,20 @@
       {
         "type": "color",
         "id": "color_linen",
-        "label": "Image stage (behind product photos)",
-        "default": "#eee9e1"
+        "label": "Image backdrop",
+        "default": "#ece7e0"
       },
       {
         "type": "color",
         "id": "color_blush",
-        "label": "Soft fill (selected options, chips)",
-        "default": "#ece4d8"
+        "label": "Blush",
+        "default": "#e7ded8"
       },
       {
         "type": "color",
         "id": "color_champagne",
-        "label": "Highlight on dark backgrounds",
-        "default": "#d8cabb"
+        "label": "Sand",
+        "default": "#d6b69a"
       },
       {
         "type": "header",
@@ -266,31 +266,31 @@
         "type": "color",
         "id": "color_stars",
         "label": "Rating stars",
-        "default": "#916f45"
+        "default": "#8f6a40"
       },
       {
         "type": "color",
         "id": "color_sale",
         "label": "Badge background",
-        "default": "#fbf8f2"
+        "default": "#9b4e4e"
       },
       {
         "type": "color",
         "id": "color_sale_text",
         "label": "Badge text",
-        "default": "#292622"
+        "default": "#ffffff"
       },
       {
         "type": "color",
         "id": "color_badge_new",
         "label": "New badge background",
-        "default": "#626553"
+        "default": "#111111"
       },
       {
         "type": "color",
         "id": "color_low_stock",
         "label": "Low-stock text",
-        "default": "#8a4b2e"
+        "default": "#9b4e4e"
       }
     ]
   },
@@ -301,14 +301,14 @@
         "type": "font_picker",
         "id": "type_heading_font",
         "label": "Heading font",
-        "default": "fraunces_n4",
+        "default": "playfair_display_n4",
         "info": "Served as WOFF2 from Shopify's font CDN and preloaded."
       },
       {
         "type": "font_picker",
         "id": "type_body_font",
         "label": "Body font",
-        "default": "dm_sans_n4"
+        "default": "inter_n4"
       },
       {
         "type": "range",
@@ -344,7 +344,7 @@
             "label": "As typed"
           }
         ],
-        "default": "uppercase"
+        "default": "none"
       },
       {
         "type": "select",
@@ -375,7 +375,7 @@
         "step": 20,
         "unit": "px",
         "label": "Content width",
-        "default": 1420
+        "default": 1340
       },
       {
         "type": "range",
@@ -385,7 +385,7 @@
         "step": 4,
         "unit": "px",
         "label": "Section spacing (desktop)",
-        "default": 108
+        "default": 80
       },
       {
         "type": "range",
@@ -468,7 +468,7 @@
         "step": 1,
         "unit": "px",
         "label": "Card lift on hover",
-        "default": 4
+        "default": 3
       },
       {
         "type": "range",
@@ -539,6 +539,10 @@
         "label": "Image ratio",
         "options": [
           {
+            "value": "portrait34",
+            "label": "Portrait 3:4 (Pandora)"
+          },
+          {
             "value": "portrait",
             "label": "Portrait 4:5"
           },
@@ -552,10 +556,10 @@
           },
           {
             "value": "tall",
-            "label": "Tall 3:4"
+            "label": "Tall 2:3"
           }
         ],
-        "default": "classic"
+        "default": "portrait34"
       },
       {
         "type": "select",
@@ -571,7 +575,7 @@
             "label": "Over the image on hover"
           }
         ],
-        "default": "below"
+        "default": "overlay"
       },
       {
         "type": "select",
@@ -587,7 +591,7 @@
             "label": "Solid"
           }
         ],
-        "default": "outline"
+        "default": "solid"
       },
       {
         "type": "checkbox",
@@ -607,7 +611,7 @@
         "type": "checkbox",
         "id": "card_show_type",
         "label": "Show category (product type)",
-        "default": true
+        "default": false
       },
       {
         "type": "checkbox",
@@ -679,7 +683,7 @@
         "type": "number",
         "id": "free_shipping_threshold",
         "label": "Free shipping threshold",
-        "default": 150,
+        "default": 75,
         "info": "In your store currency. 0 hides the progress bar."
       },
       {
@@ -704,7 +708,7 @@
         "type": "text",
         "id": "cart_reassurance",
         "label": "Reassurance line",
-        "default": "Secure checkout · Easy 30-day returns"
+        "default": "Free shipping over $75 · 30-day returns"
       },
       {
         "type": "checkbox",
@@ -804,12 +808,6 @@
         "step": 1,
         "label": "Maximum business days",
         "default": 7
-      },
-      {
-        "type": "text",
-        "id": "delivery_white_glove_tag",
-        "label": "White-glove product tag",
-        "default": "white-glove"
       }
     ]
   },
@@ -826,7 +824,7 @@
         "type": "text",
         "id": "search_suggestions",
         "label": "Popular searches (comma-separated)",
-        "default": "Living room, Lighting, Tables, Textiles"
+        "default": "Dresses, Blazers, Knitwear, Bags"
       }
     ]
   }

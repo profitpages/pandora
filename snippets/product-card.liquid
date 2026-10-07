@@ -16,8 +16,10 @@
       assign ratio_value = 1
     when 'portrait'
       assign ratio_value = 0.8
-    when 'tall'
+    when 'portrait34', 'tall34'
       assign ratio_value = 0.75
+    when 'tall'
+      assign ratio_value = 0.667
     else
       assign ratio_value = 0.842
   endcase

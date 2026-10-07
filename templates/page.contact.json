@@ -8,7 +8,7 @@
       "type": "contact-form",
       "settings": {}
     },
-    "showrooms": {
+    "stores": {
       "type": "boutiques",
       "settings": {},
       "blocks": {
@@ -41,6 +41,6 @@
   "order": [
     "main",
     "form",
-    "showrooms"
+    "stores"
   ]
 }

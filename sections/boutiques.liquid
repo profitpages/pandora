@@ -33,7 +33,7 @@
 
 {% schema %}
 {
-  "name": "Showrooms",
+  "name": "Stores",
   "class": "section-boutiques",
   "max_blocks": 6,
   "settings": [
@@ -47,13 +47,13 @@
       "type": "text",
       "id": "heading",
       "label": "Heading",
-      "default": "Visit our showrooms"
+      "default": "Visit our stores"
     },
     {
       "type": "richtext",
       "id": "text",
       "label": "Text",
-      "default": "<p>Sit on the sofas, feel the fabrics and plan your room with a designer.</p>"
+      "default": "<p>Try the collection on, feel the fabrics and book a fitting with a stylist.</p>"
     },
     {
       "type": "color_scheme",
@@ -65,7 +65,7 @@
   "blocks": [
     {
       "type": "store",
-      "name": "Showroom",
+      "name": "Store",
       "settings": [
         {
           "type": "image_picker",
@@ -105,7 +105,7 @@
   ],
   "presets": [
     {
-      "name": "Showrooms",
+      "name": "Stores",
       "blocks": [
         {
           "type": "store"

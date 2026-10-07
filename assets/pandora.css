@@ -1,0 +1,65 @@
+/* ==========================================================================
+   Pandora skin — loaded after theme.css. Editorial luxury: paper and ink, Playfair Display titles in
+   sentence case with tight tracking, Inter body, small uppercase eyebrows, square forms, hairlines, gold hover.
+   ========================================================================== */
+h1, h2, h3, h4 { letter-spacing: -.03em; word-spacing: 0; line-height: 1.05; }
+.display { letter-spacing: -.035em; line-height: 1.02; }
+.h2 { font-size: calc(clamp(2rem, 3.4vw, 2.5rem) * var(--heading-scale)); letter-spacing: -.03em; }
+.kicker { font-size: .69rem; font-weight: 600; letter-spacing: .18em; color: var(--text); }
+.kicker--accent { color: var(--accent); }
+.sec-head__text { font-size: .9rem; }
+:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; }
+::selection { background: rgba(178, 138, 90, .28); }
+
+/* Buttons: ink, uppercase, gold on hover */
+.btn { min-height: 48px; padding: 0 24px; font-size: .69rem; letter-spacing: .15em; }
+.has-motion .btn:not(.btn--link):hover { transform: translateY(-2px); }
+.btn--outline:hover { --_bg: var(--btn-outline); --_fg: var(--bg); }
+
+/* Header & navigation */
+.announce { font-size: .625rem; letter-spacing: .15em; }
+.wordmark__text { font-size: 1.375rem; font-weight: 600; letter-spacing: .08em; }
+.wordmark__text--spaced { letter-spacing: .08em; }
+.nav__link, .nav--plain .nav__link { font-size: .69rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.nav__link--sale, .sheet__link--sale { color: #9b4e4e; }
+.header__inner { min-height: 74px; }
+
+/* Placeholder artwork (Shopify apparel illustrations) */
+.cosmo--ph { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: 1; }
+.cosmo--ph .cosmo-ph { width: 100%; height: 100%; fill: rgba(17, 17, 17, .32); background: #ece7e0; filter: grayscale(1) sepia(.12); opacity: .55; mix-blend-mode: multiply; }
+.cosmo-tone--light .cosmo-ph { fill: rgba(17, 17, 17, .28); background: #e3dcd3; }
+.art-fallback { background: #ece7e0; }
+.art-fallback:has(.cosmo--ph) { position: relative; min-height: 120px; }
+
+/* Cards */
+.card__media { background: #ece7e0; }
+.card__title { font: 500 .82rem/1.45 var(--font-body); letter-spacing: 0; }
+.card .price { font-size: .82rem; font-weight: 400; }
+.price__was { color: #777; }
+.price--sale .price__now { color: #9b4e4e; }
+.card__badges .badge { padding: 6px 8px; font-size: .6rem; letter-spacing: .12em; }
+.badge--sale { background: #9b4e4e; color: #fff; }
+.wish { border-radius: 50%; background: rgba(250, 248, 245, .9); }
+.card__add { font-size: .65rem; letter-spacing: .12em; }
+.card__overlay { left: 0; right: 0; bottom: 0; }
+.card__overlay .card__add { min-height: 44px; border: 0; background: #111; color: #fff; }
+.card__overlay .card__add:hover { background: var(--action); color: #fff; }
+@media (hover: hover) and (min-width: 750px) {
+  .card__overlay { opacity: 1; transform: translateY(100%); transition: transform .25s var(--ease); }
+  .card__media:has(.card__overlay) { overflow: hidden; }
+  .card:hover .card__overlay, .card:focus-within .card__overlay { transform: none; }
+}
+.rating__stars { --stars: #8f6a40; }
+
+/* Testimonials (Canva "Words We Keep") */
+.quotes { gap: 24px; background: none; border: 0; }
+.quote figure { padding: clamp(28px, 3vw, 36px); background: var(--card); }
+.quote__text { font-size: 1.3rem; line-height: 1.55; }
+.quote__by { font-size: .69rem; letter-spacing: .14em; text-transform: uppercase; }
+
+/* Footer */
+.footer__title { font-size: .69rem; letter-spacing: .15em; }
+.footer__links a { font-size: .82rem; color: color-mix(in srgb, var(--text) 82%, transparent); }
+.footer__blurb { font-size: .82rem; }
+.quote figure .quote__by { display: grid; gap: 4px; }
+.quote__by span { overflow-wrap: anywhere; }

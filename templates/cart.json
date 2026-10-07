@@ -9,11 +9,12 @@
       "settings": {
         "kicker": "",
         "heading": "You might also like",
+        "heading_align": "left",
         "link_label": "",
         "limit": 4,
         "columns": 4,
         "card_style": "plain",
-        "image_ratio": "portrait"
+        "image_ratio": "portrait34"
       }
     }
   },

@@ -149,7 +149,7 @@
                   {%- if paginate.current_page == 1 -%}
                     {%- for promo in section.blocks -%}
                       {%- if promo.type == 'promo' and promo.settings.position == forloop.parentloop.index -%}
-                        <li class="grid-promo grid-promo--{{ promo.settings.width }}{% if promo.settings.image_right %} grid-promo--image-right{% endif %} color-{{ promo.settings.color_scheme }}" {{ promo.shopify_attributes }}>
+                        <li class="grid-promo grid-promo--{{ promo.settings.width }} grid-promo--{{ promo.settings.style }}{% if promo.settings.image_right %} grid-promo--image-right{% endif %} color-{{ promo.settings.color_scheme }}" {{ promo.shopify_attributes }}>
                           <div class="grid-promo__media">{%- render 'responsive-image', image: promo.settings.image, max: 1400, sizes: '(min-width: 990px) 50vw, 90vw', art: 'sofa' -%}</div>
                           <div class="grid-promo__copy">
                             {%- if promo.settings.kicker != blank -%}<p class="kicker">{{ promo.settings.kicker | escape }}</p>{%- endif -%}
@@ -314,6 +314,10 @@
       "label": "Image ratio",
       "options": [
         {
+          "value": "portrait34",
+          "label": "Portrait 3:4"
+        },
+        {
           "value": "classic",
           "label": "Classic (4:4.75)"
         },
@@ -330,7 +334,7 @@
           "label": "Tall 3:4"
         }
       ],
-      "default": "classic"
+      "default": "portrait34"
     },
     {
       "type": "checkbox",
@@ -397,6 +401,22 @@
       "name": "Editorial tile in grid",
       "settings": [
         {
+          "type": "select",
+          "id": "style",
+          "label": "Style",
+          "options": [
+            {
+              "value": "overlay",
+              "label": "Text on the image (Pandora)"
+            },
+            {
+              "value": "split",
+              "label": "Image beside a colour panel"
+            }
+          ],
+          "default": "overlay"
+        },
+        {
           "type": "range",
           "id": "position",
           "label": "Show before product",
@@ -449,7 +469,7 @@
           "type": "richtext",
           "id": "text",
           "label": "Text",
-          "default": "<p>Warm woods, tactile fabrics and enduring forms, chosen to become part of your everyday.</p>"
+          "default": "<p>Effortless pieces for the places you are going — and the ones you discover along the way.</p>"
         },
         {
           "type": "text",

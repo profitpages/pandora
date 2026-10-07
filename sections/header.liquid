@@ -87,7 +87,7 @@
                   </div>
                 </details>
               {%- else -%}
-                <a class="nav__link{% if link.active %} is-active{% endif %}" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+                <a class="nav__link{% if link.active %} is-active{% endif %}{% assign lt = link.title | downcase %}{% if lt contains 'sale' %} nav__link--sale{% endif %}" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
               {%- endif -%}
             </li>
           {%- endfor -%}
@@ -141,7 +141,7 @@
                   </ul>
                 </details>
               {%- else -%}
-                <a class="sheet__link" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+                <a class="sheet__link{% assign lt = link.title | downcase %}{% if lt contains 'sale' %} sheet__link--sale{% endif %}" href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
               {%- endif -%}
             </li>
           {%- endfor -%}

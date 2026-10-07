@@ -1,27 +1,131 @@
 {
   "sections": {
     "hero": {
-      "type": "hero",
+      "type": "split-hero",
+      "settings": {}
+    },
+    "categories": {
+      "type": "collection-grid",
       "settings": {
-        "height": "lg",
-        "content_x": "left",
-        "content_y": "bottom",
-        "overlay": 65,
-        "placeholder_art": "room",
-        "kicker": "Designed for better living",
-        "heading": "Make space for beautiful living",
-        "text": "<p>Thoughtfully designed furniture and objects for a home that feels like you.</p>",
-        "button_label": "Shop the collection",
-        "button_style": "light",
-        "button2_label": "Explore new arrivals",
-        "button2_style": "ghost-light"
+        "kicker": "Explore the collection",
+        "heading": "Shop by Category",
+        "text": "",
+        "heading_align": "left",
+        "link_label": "View all",
+        "link": "/collections",
+        "label_position": "below",
+        "tile_link_label": "",
+        "ratio": "tall",
+        "columns": 4,
+        "columns_mobile": "2"
+      },
+      "blocks": {
+        "collection_1": {
+          "type": "collection",
+          "settings": {
+            "title": "Dresses"
+          }
+        },
+        "collection_2": {
+          "type": "collection",
+          "settings": {
+            "title": "Tops"
+          }
+        },
+        "collection_3": {
+          "type": "collection",
+          "settings": {
+            "title": "Shoes"
+          }
+        },
+        "collection_4": {
+          "type": "collection",
+          "settings": {
+            "title": "Bags"
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3",
+        "collection_4"
+      ]
+    },
+    "new_arrivals": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "Just landed",
+        "heading": "New Arrivals",
+        "text": "",
+        "heading_align": "center",
+        "link_label": "",
+        "limit": 4,
+        "columns": 4,
+        "layout": "grid",
+        "card_style": "plain",
+        "image_ratio": "portrait34",
+        "quick_add_position": "overlay",
+        "show_rating": false,
+        "color_scheme": "scheme-1"
       }
+    },
+    "sale_promo": {
+      "type": "promo-banner",
+      "settings": {
+        "kicker": "",
+        "heading": "",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "promo_1": {
+          "type": "promo",
+          "settings": {
+            "layout": "chair",
+            "kicker": "Limited time",
+            "heading": "Summer Sale – Up to 40% Off",
+            "text": "<p>A considered selection of seasonal pieces, now with a little more room to discover.</p>",
+            "link_label": "Shop the sale",
+            "link": "/collections/sale",
+            "color_scheme": "scheme-4"
+          }
+        }
+      },
+      "block_order": [
+        "promo_1"
+      ]
+    },
+    "best_sellers": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "The icons",
+        "heading": "Best Sellers",
+        "text": "",
+        "heading_align": "left",
+        "link_label": "Shop all",
+        "link": "/collections/all?sort_by=best-selling",
+        "link_position": "header",
+        "limit": 4,
+        "columns": 4,
+        "layout": "grid",
+        "card_style": "plain",
+        "image_ratio": "portrait34",
+        "quick_add_position": "overlay",
+        "show_rating": true,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "story": {
+      "type": "brand-story",
+      "settings": {}
     },
     "trust": {
       "type": "trust-bar",
       "settings": {
-        "color_scheme": "scheme-2",
-        "caps": true
+        "show_icons": true,
+        "caps": true,
+        "full_width": true,
+        "color_scheme": "scheme-1"
       },
       "blocks": {
         "item_1": {
@@ -29,7 +133,7 @@
           "settings": {
             "icon": "truck",
             "title": "Free shipping",
-            "text": "On orders over $150"
+            "text": ""
           }
         },
         "item_2": {
@@ -37,23 +141,23 @@
           "settings": {
             "icon": "return",
             "title": "Easy returns",
-            "text": "30-day returns"
+            "text": ""
           }
         },
         "item_3": {
           "type": "item",
           "settings": {
-            "icon": "hammer",
-            "title": "Quality craft",
-            "text": "Made with care"
+            "icon": "shield-check",
+            "title": "Secure payment",
+            "text": ""
           }
         },
         "item_4": {
           "type": "item",
           "settings": {
-            "icon": "shield-check",
-            "title": "Secure checkout",
-            "text": "Shop with confidence"
+            "icon": "headphones",
+            "title": "24/7 support",
+            "text": ""
           }
         }
       },
@@ -64,273 +168,16 @@
         "item_4"
       ]
     },
-    "rooms": {
-      "type": "editorial-cards",
-      "settings": {
-        "kicker": "",
-        "heading": "Shop by room",
-        "text": "<p>Create spaces that feel unmistakably yours.</p>",
-        "card_height": 480
-      },
-      "blocks": {
-        "card_1": {
-          "type": "card",
-          "settings": {
-            "title": "Living room",
-            "text": "Comfort meets character",
-            "link_label": "Explore →"
-          }
-        },
-        "card_2": {
-          "type": "card",
-          "settings": {
-            "title": "Bedroom",
-            "text": "A softer place to unwind",
-            "link_label": "Explore →"
-          }
-        },
-        "card_3": {
-          "type": "card",
-          "settings": {
-            "title": "Dining",
-            "text": "Made for gathering",
-            "link_label": "Explore →"
-          }
-        },
-        "card_4": {
-          "type": "card",
-          "settings": {
-            "title": "Home office",
-            "text": "Work beautifully",
-            "link_label": "Explore →"
-          }
-        }
-      },
-      "block_order": [
-        "card_1",
-        "card_2",
-        "card_3",
-        "card_4"
-      ]
-    },
-    "best_sellers": {
-      "type": "featured-products",
-      "settings": {
-        "kicker": "",
-        "heading": "Best sellers",
-        "text": "<p>The pieces our customers love most.</p>",
-        "heading_align": "center",
-        "link_label": "Shop all best sellers →",
-        "link_position": "bottom",
-        "limit": 4,
-        "columns": 4,
-        "card_style": "plain",
-        "image_ratio": "classic",
-        "quick_add_position": "below",
-        "color_scheme": "scheme-1"
-      }
-    },
-    "slow_living": {
-      "type": "image-with-text",
-      "settings": {
-        "layout": "panel",
-        "image_side": "left",
-        "placeholder_art": "room",
-        "min_height": 600,
-        "kicker": "Our point of view",
-        "kicker_plain": true,
-        "heading": "The art of slow living",
-        "text": "<p>Create a home that gives you room to breathe. Discover timeless pieces, natural textures, and thoughtful details designed for everyday living.</p>",
-        "button_label": "Discover our philosophy",
-        "button_style": "outline",
-        "color_scheme": "scheme-4"
-      }
-    },
-    "new_arrivals": {
-      "type": "featured-products",
-      "settings": {
-        "kicker": "",
-        "heading": "New arrivals",
-        "text": "<p>Fresh pieces for spaces that keep evolving.</p>",
-        "heading_align": "center",
-        "link_label": "Shop new arrivals →",
-        "link_position": "bottom",
-        "limit": 4,
-        "columns": 4,
-        "card_style": "plain",
-        "image_ratio": "classic",
-        "show_rating": false,
-        "color_scheme": "scheme-1"
-      }
-    },
-    "natural": {
-      "type": "hero",
-      "settings": {
-        "height": "md",
-        "content_x": "left",
-        "content_y": "center",
-        "overlay": 60,
-        "placeholder_art": "sofa",
-        "title_as_h1": false,
-        "kicker": "A considered edit",
-        "heading": "The natural collection",
-        "text": "<p>Warm woods, organic textures, and timeless forms inspired by nature.</p>",
-        "button_label": "Explore the collection",
-        "button_style": "light",
-        "button2_label": ""
-      }
-    },
-    "styles": {
-      "type": "editorial-cards",
-      "settings": {
-        "kicker": "",
-        "heading": "Find your style",
-        "card_height": 480
-      },
-      "blocks": {
-        "card_1": {
-          "type": "card",
-          "settings": {
-            "title": "Minimal",
-            "text": "Clean lines. Quiet luxury.",
-            "link_label": ""
-          }
-        },
-        "card_2": {
-          "type": "card",
-          "settings": {
-            "title": "Organic",
-            "text": "Natural textures. Earthy tones.",
-            "link_label": ""
-          }
-        },
-        "card_3": {
-          "type": "card",
-          "settings": {
-            "title": "Modern",
-            "text": "Bold forms. Contemporary living.",
-            "link_label": ""
-          }
-        },
-        "card_4": {
-          "type": "card",
-          "settings": {
-            "title": "Timeless",
-            "text": "Pieces made to last.",
-            "link_label": ""
-          }
-        }
-      },
-      "block_order": [
-        "card_1",
-        "card_2",
-        "card_3",
-        "card_4"
-      ]
-    },
-    "shop_the_look": {
-      "type": "shop-the-look",
-      "settings": {
-        "kicker": "A room to return to",
-        "heading": "Shop the look",
-        "text": "<p>Layer sculptural forms, tactile finishes, and low-lit warmth for an interior that feels effortlessly composed.</p>",
-        "button_label": "Shop the look",
-        "show_list": false,
-        "scene_height": 640
-      },
-      "blocks": {
-        "hotspot_1": {
-          "type": "hotspot",
-          "settings": {
-            "x": 34,
-            "y": 38
-          }
-        },
-        "hotspot_2": {
-          "type": "hotspot",
-          "settings": {
-            "x": 62,
-            "y": 56
-          }
-        },
-        "hotspot_3": {
-          "type": "hotspot",
-          "settings": {
-            "x": 46,
-            "y": 76
-          }
-        }
-      },
-      "block_order": [
-        "hotspot_1",
-        "hotspot_2",
-        "hotspot_3"
-      ]
-    },
-    "promo": {
-      "type": "hero",
-      "settings": {
-        "height": "sm",
-        "content_x": "left",
-        "content_y": "center",
-        "overlay": 55,
-        "placeholder_art": "lamp",
-        "title_as_h1": false,
-        "kicker": "",
-        "heading": "Small details. Big difference.",
-        "text": "<p>Discover the finishing touches that transform a room.</p>",
-        "button_label": "Shop home accessories",
-        "button_style": "light",
-        "button2_label": ""
-      }
-    },
-    "testimonials": {
-      "type": "testimonials",
-      "settings": {
-        "layout": "lined",
-        "kicker": "",
-        "heading": "Made for real homes",
-        "color_scheme": "scheme-3"
-      },
-      "blocks": {
-        "testimonial_1": {
-          "type": "testimonial",
-          "settings": {
-            "quote": "Everything feels beautifully considered. The quality and design completely transformed our living room.",
-            "author": "Customer name",
-            "detail": "Verified buyer"
-          }
-        },
-        "testimonial_2": {
-          "type": "testimonial",
-          "settings": {
-            "quote": "The lamp is even more beautiful in person. It gives the whole room a softer, warmer feeling.",
-            "author": "Customer name",
-            "detail": "Verified buyer"
-          }
-        },
-        "testimonial_3": {
-          "type": "testimonial",
-          "settings": {
-            "quote": "Beautiful materials, quick delivery and pieces that feel made to stay.",
-            "author": "Customer name",
-            "detail": "Verified buyer"
-          }
-        }
-      },
-      "block_order": [
-        "testimonial_1",
-        "testimonial_2",
-        "testimonial_3"
-      ]
-    },
-    "social": {
+    "instagram": {
       "type": "social-gallery",
       "settings": {
-        "heading": "Home, your way",
-        "text": "<p>See how our community styles their spaces.</p>",
-        "layout": "mosaic",
-        "link_label": "@pandorafashi · Follow along →"
+        "kicker": "Follow along",
+        "heading": "@pandorafashi",
+        "text": "",
+        "layout": "grid",
+        "columns": 6,
+        "link_label": "",
+        "color_scheme": "scheme-1"
       },
       "blocks": {
         "photo_1": {
@@ -367,31 +214,75 @@
         "photo_6"
       ]
     },
+    "reviews": {
+      "type": "testimonials",
+      "settings": {
+        "layout": "cards",
+        "kicker": "From our community",
+        "heading": "Words We Keep",
+        "text": "",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "testimonial_1": {
+          "type": "testimonial",
+          "settings": {
+            "stars": 5,
+            "quote": "The pieces feel considered without trying too hard. I wear my blazer everywhere.",
+            "author": "Customer name",
+            "detail": "Verified buyer"
+          }
+        },
+        "testimonial_2": {
+          "type": "testimonial",
+          "settings": {
+            "stars": 5,
+            "quote": "Beautiful fabric, clean fit, and the kind of quality that makes getting dressed easy.",
+            "author": "Customer name",
+            "detail": "Verified buyer"
+          }
+        },
+        "testimonial_3": {
+          "type": "testimonial",
+          "settings": {
+            "stars": 5,
+            "quote": "This has become my first stop whenever I want something quietly special.",
+            "author": "Customer name",
+            "detail": "Verified buyer"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3"
+      ]
+    },
     "newsletter": {
       "type": "newsletter",
       "settings": {
-        "kicker": "",
-        "heading": "Make your home a little more beautiful.",
-        "text": "<p>Join our community for new collections, interior inspiration, styling ideas, and exclusive offers.</p>",
-        "placeholder": "Your email address",
-        "button_label": "Join us",
+        "layout": "center",
+        "field_style": "box",
+        "kicker": "A note from us",
+        "heading": "Get 10% off your first order",
+        "text": "<p>Join for first access to new collections, considered edits, and private offers.</p>",
+        "placeholder": "Enter your email address",
+        "button_label": "Subscribe",
+        "consent": "By subscribing, you agree to receive email updates. You can unsubscribe at any time.",
         "color_scheme": "scheme-5"
       }
     }
   },
   "order": [
     "hero",
-    "trust",
-    "rooms",
-    "best_sellers",
-    "slow_living",
+    "categories",
     "new_arrivals",
-    "natural",
-    "styles",
-    "shop_the_look",
-    "promo",
-    "testimonials",
-    "social",
+    "sale_promo",
+    "best_sellers",
+    "story",
+    "trust",
+    "instagram",
+    "reviews",
     "newsletter"
   ]
 }

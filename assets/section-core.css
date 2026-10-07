@@ -218,3 +218,15 @@ a.trust-strip__title:hover { text-decoration: underline; }
   .footer__bottom { align-items: flex-start; }
   .footer__legal-row, .footer__utility { flex-direction: column; align-items: flex-start; }
 }
+
+/* Pandora: collection tile with the name below the photo (Canva "Shop by Category") */
+.ctile--below { aspect-ratio: auto; display: grid; gap: 12px; overflow: visible; background: none; color: var(--text); }
+.ctile--below .ctile__media { position: relative; display: block; aspect-ratio: var(--ratio, .75); overflow: hidden; background: var(--linen); }
+.ctile--below .ctile__media .ctile__img, .ctile--below .ctile__media .art-fallback { position: absolute; inset: 0; }
+.ctile--below .ctile__body { position: static; gap: 4px; }
+.ctile--below .ctile__title { font-size: 1.375rem; text-transform: none; letter-spacing: -.01em; }
+.ctile--below .ctile__go { color: var(--muted); }
+.has-motion .ctile--below:hover .ctile__img { transform: scale(1.055); }
+
+/* Testimonials: one column on phones (must follow the base .quotes rule above) */
+@media (max-width: 749px) { .quotes { grid-template-columns: minmax(0, 1fr); } }
