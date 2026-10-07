@@ -122,6 +122,10 @@
         "collapsible_13"
       ]
     },
+    "fit_care": {
+      "type": "fit-care",
+      "settings": {}
+    },
     "promo": {
       "type": "image-with-text",
       "settings": {
@@ -191,6 +195,7 @@
   },
   "order": [
     "main",
+    "fit_care",
     "promo",
     "complete_look",
     "reviews",

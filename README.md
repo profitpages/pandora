@@ -87,6 +87,16 @@ Built from the Canva site `pandora-fashi-shopify-homepage` (home, product page, 
 - **Split hero:** photo beside a tinted copy panel, with two buttons. The photo stacks first on phones and can have its own mobile image.
 - **Brand story:** a centred statement, a round portrait between hairlines, a signature and a link.
 
+### Extra fashion sections
+| Section | What it does |
+|---|---|
+| **Size finder** | Shoppers enter bust, waist and hip (cm or in). It recommends the smallest size from your chart that fits all three, notes when they're close to the next size, and shows the chart with the match highlighted. The chart is your own blocks (one per size); the preset numbers are a sample to replace. |
+| **Dual banner** | Two tall editorial images side by side (Women / Men), each with an eyebrow, a serif title and a link. Can run full width. |
+| **Lookbook** | A swipeable strip of styled looks (3:4 photos, "Look 1, 2…" tags, italic captions), each listing up to 4 tagged products with prices. |
+| **Shop by colour** | Round swatches (a colour or a fabric photo) that open a collection filtered by colour (`?filter.v.option.color=…`). Turn on the colour filter in Search & Discovery and set your option name (Color/Colour). |
+| **Fit & care** (product page) | A fit scale (runs small → true to size → runs large), model info and laundry care symbols, from the product metafields `custom.fit`, `custom.model_info` and `custom.care_symbols` (machine_wash, hand_wash, dry_clean, no_bleach, iron_low, no_tumble, line_dry, dry_flat). Hidden on products without them. Already placed on the product template. |
+| **Welcome popup** | A newsletter dialog in the footer group: native `<dialog>` with Escape, backdrop click and "No thanks" to close. It appears once after a delay (8s) and not again for 14 days (both adjustable), then shows a thank-you after signup. In the theme editor it opens only while selected. Never on cart or password pages. Tagged `welcome-popup` in Customers. |
+
 Collection tiles can show the name **below** the photo (Pandora) or on it. The collection grid's promo block has an **overlay** style (text on the photo) as well as the split style.
 
 Every Haven extra section is included with fashion copy:
@@ -118,7 +128,8 @@ Until you upload images, empty slots show Shopify's own line placeholders, muted
 - **Sale promo:** "Up to 40% off" must match a real sale.
 - **Newsletter:** "Get 10% off your first order" needs a real welcome discount.
 - **Store figures:** "Free shipping over $75", "30-day returns" and "24/7 support" must match your store.
-- **Size guide:** the measurements in the product size guide block are a sample. Replace them, or link a size guide page.
+- **Size guide and size finder:** the measurements in the product size guide block and the size finder chart are a sample. Replace them, or link a size guide page.
+- **Welcome popup:** it promises 10% off. Set up that discount or welcome email, change the copy, or switch the popup off in the footer group.
 
 ## 7. Apps
 - **Reviews:** Judge.me, Okendo or Shopify Product Reviews.

@@ -49,9 +49,14 @@
         "show_policies": true,
         "show_payment": true
       }
+    },
+    "welcome": {
+      "type": "welcome-popup",
+      "settings": {}
     }
   },
   "order": [
-    "footer"
+    "footer",
+    "welcome"
   ]
 }

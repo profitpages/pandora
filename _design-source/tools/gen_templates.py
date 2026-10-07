@@ -107,6 +107,7 @@ main_blocks = [
 ]
 write('templates/product.json', [
     ("main", sec('main-product', settings={"show_breadcrumb": True, "sticky_bar": True, "thumbs_position": "left", "lifestyle_first": False, "show_badge": False, "show_wishlist": False, "enable_zoom": True}, blocks=main_blocks)),
+    ("fit_care", sec('fit-care')),
     ("promo", sec('image-with-text', settings={"layout": "split", "image_side": "left", "placeholder_art": "sofa", "min_height": 440, "kicker": "The Occasion Edit", "kicker_plain": True,
         "heading": "Designed for your next occasion", "text": "<p>From late dinners to unforgettable entrances, discover pieces that turn getting dressed into a ritual.</p>",
         "button_label": "Discover the edit", "button_link": ALL, "button_style": "solid", "color_scheme": "scheme-7", "section_scheme": "scheme-1"})),
@@ -167,7 +168,8 @@ entries = []
 for n in optional:
     sc = schema(n)
     if not sc.get('presets'): continue
-    if 'templates' in sc.get('enabled_on', {}) and 'index' not in sc['enabled_on']['templates']: continue
+    eo = sc.get('enabled_on')
+    if eo and 'index' not in eo.get('templates', []): continue
     for p in sc['presets']:
         key = re.sub(r'[^a-z0-9]+', '_', (n + '_' + p['name']).lower())[:40]
         entries.append((key, sec(n, p['name'])))
@@ -193,6 +195,7 @@ fg = {"type": "footer", "name": "Footer group", "sections": {"footer": {"type": 
     "contact": {"type": "text", "settings": {"heading": "Contact", "text": "<p>hello@yourstore.com<br>Mon–Fri, 9am–5pm</p>"}}},
     "block_order": ["shop", "help", "about", "contact"],
     "settings": {"color_scheme": "scheme-6", "blurb": "<p>Contemporary fashion, thoughtfully chosen for every day.</p>", "show_social": True,
-                 "show_country": True, "show_language": True, "show_policies": True, "show_payment": True}}}, "order": ["footer"]}
+                 "show_country": True, "show_language": True, "show_policies": True, "show_payment": True}},
+    "welcome": sec('welcome-popup')}, "order": ["footer", "welcome"]}
 json.dump(fg, open('sections/footer-group.json', 'w', encoding='utf-8', newline='\n'), indent=2, ensure_ascii=False)
 print(sorted(os.listdir('templates')))
