@@ -114,6 +114,18 @@
             "source": "custom",
             "content": "<p>See the size guide for measurements. Model information is shown in the product description where available.</p>"
           }
+        },
+        "quantity_breaks": {
+          "type": "quantity_breaks",
+          "settings": {
+            "heading": "Buy more, save more"
+          }
+        },
+        "bundle": {
+          "type": "bundle",
+          "settings": {
+            "heading": "Complete the look"
+          }
         }
       },
       "block_order": [
@@ -124,7 +136,9 @@
         "divider_5",
         "variant_picker_6",
         "divider_7",
+        "quantity_breaks",
         "buy_buttons_8",
+        "bundle",
         "inventory_9",
         "collapsible_10",
         "collapsible_11",

@@ -162,3 +162,6 @@ Until you upload images, empty slots show Shopify's own line placeholders, muted
 - **Gallery:** the thumbnail column and the 623px main stage measured correctly on desktop, with every image loaded.
 - **Mobile layout check at 375 and 320px:** no horizontal overflow and no tiny text on home, product, collection, cart, search and the three demo pages.
 - **Theme Check:** 0 errors (one warning inherited from the review card snippet).
+
+## Profit Pages add-ons
+Quantity breaks, bundle, reviews and cart upsells come from the store-builder kit (`scripts/theme-addons`). After regenerating templates with `gen_templates.py`, re-run `node store-builder/scripts/theme-addons/apply.cjs <this folder> <key>` so `templates/product.json` gets its quantity-breaks and bundle blocks back.
