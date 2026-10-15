@@ -280,3 +280,6 @@ media-gallery:not(:has(.gallery__thumbs)) { grid-template-columns: minmax(0, 1fr
 @media (max-width: 749px) {
   .variants__list--boxes { grid-template-columns: repeat(min(var(--n, 5), 5), minmax(0, 1fr)); gap: 6px; }
 }
+
+/* Unknown colour names: a neutral grey under the named colour (an invalid name leaves just the grey) */
+.variants__pill--swatch .swatch--colour { background-color: color-mix(in srgb, var(--text) 12%, var(--bg)); background-image: linear-gradient(var(--swatch), var(--swatch)); }

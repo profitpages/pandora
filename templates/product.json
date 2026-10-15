@@ -232,7 +232,7 @@
         "link_label": "",
         "limit": 4,
         "columns": 4,
-        "image_ratio": "portrait34",
+        "image_ratio": "adapt",
         "show_bundle": false,
         "show_quick_add": true,
         "color_scheme": "scheme-1"
@@ -408,7 +408,7 @@
         "columns": 4,
         "layout": "grid",
         "card_style": "plain",
-        "image_ratio": "portrait34",
+        "image_ratio": "adapt",
         "show_quick_add": true,
         "color_scheme": "scheme-1"
       }

@@ -12,7 +12,7 @@
         "heading_align": "left",
         "link_label": "",
         "card_style": "plain",
-        "image_ratio": "portrait34",
+        "image_ratio": "adapt",
         "limit": 4,
         "columns": 4
       }
